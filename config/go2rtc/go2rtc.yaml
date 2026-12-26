@@ -1,0 +1,9 @@
+streams:
+  Watch-Dog-1: "rtsp://<CAM_USER>:<CAM_PASSWORD>@<CAM_WD1_IP>:554/onvif2#media=video"
+  Watch-Dog-2: "rtsp://<CAM_USER>:<CAM_PASSWORD>@<CAM_WD2_IP>:554/stream2#media=video"
+  Watch-Dog-3: "http://<CAM_WD3_IP>:81/videostream.cgi?user=<CAM_USER>&pwd=<CAM_PASSWORD>"
+  Watch-Dog-4: "rtsp://admin:@<CAM_WD4_IP>:554/ch0_0.264#media=video"
+  Ender-A: "http://<ENDER_A_LAN_IP>/webcam/?action=stream"
+  Ender-B: "http://<ENDER_B_LAN_IP>/webcam/?action=stream"
+  Xiaomi-Yi:
+    - ffmpeg:rtsp://<CAM_XIAOMI_IP>/live#video=copy#input=rtsp/udp

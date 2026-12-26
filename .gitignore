@@ -1,0 +1,25 @@
+# Node-RED credentials & runtime state
+flows_cred.json
+*_cred.json
+.config*.json
+.sessions.json
+node_modules/
+
+# Secrets, environment & SSH keys
+.env
+.env.*
+*.key
+*.pem
+.ssh/
+
+# Logs & temporary backups
+*.log
+*.bak
+*.bak.*
+mosquitto/data/
+mosquitto/log/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp

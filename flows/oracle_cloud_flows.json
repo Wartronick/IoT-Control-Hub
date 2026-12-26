@@ -1,0 +1,1888 @@
+[
+    {
+        "id": "109eef104a1e2211",
+        "type": "tab",
+        "label": "Server Metrics",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "flow_painel_oficina",
+        "type": "tab",
+        "label": "Workshop Panel",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "a8234693e24ca6d9",
+        "type": "tab",
+        "label": "Weather",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "d4d5614b14c96f2e",
+        "type": "tab",
+        "label": "3D Printers",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "3a12b8b8ca90a507",
+        "type": "tab",
+        "label": "Lab Cameras",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "tab_xiao_esp32s3",
+        "type": "tab",
+        "label": "XIAO ESP32S3",
+        "disabled": false,
+        "info": "Fluxo de câmera MJPEG nativo e telemetria do Seeed Studio XIAO ESP32S3 Sense"
+    },
+    {
+        "id": "mqtt_broker_local",
+        "type": "mqtt-broker",
+        "name": "Oracle Broker",
+        "broker": "<ORACLE_TAILSCALE_IP>",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 15,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "e433dc0601e6f06b",
+        "type": "ui_tab",
+        "name": "Wartronick Control",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "b982959dc6cd8d0a",
+        "type": "ui_group",
+        "name": "Raspberry Pi 3",
+        "tab": "e433dc0601e6f06b",
+        "order": 1,
+        "disp": false,
+        "width": 8,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "82f282cd5c290d61",
+        "type": "ui_group",
+        "name": "Raspberry Pi 4",
+        "tab": "e433dc0601e6f06b",
+        "order": 2,
+        "disp": false,
+        "width": 8,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "3f2c658cbf5a22c6",
+        "type": "ui_group",
+        "name": "Oracle Cloud",
+        "tab": "e433dc0601e6f06b",
+        "order": 3,
+        "disp": false,
+        "width": 8,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "05dcb42f53080b92",
+        "type": "ui_group",
+        "name": "Curitiba Weather",
+        "tab": "e433dc0601e6f06b",
+        "order": 5,
+        "disp": false,
+        "width": 8,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "f08de56a0e10bc53",
+        "type": "ui_group",
+        "name": "Ender-3 B",
+        "tab": "e433dc0601e6f06b",
+        "order": 7,
+        "disp": false,
+        "width": 8,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "b924ab41f8272eb1",
+        "type": "ui_group",
+        "name": "Ender-3 A",
+        "tab": "e433dc0601e6f06b",
+        "order": 6,
+        "disp": false,
+        "width": 8,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "272899c6c66982b3",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-dark",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#ff7b00",
+                "baseFont": "Verdana,Verdana,Geneva,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#097479",
+                    "value": "#ff7b00",
+                    "edited": true
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#ff7b00",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#ffa34d",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#555555",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#eeeeee",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#ff7b00",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "Verdana,Verdana,Geneva,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Wartronick Control Hub",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 66,
+                "sy": 44,
+                "gx": 8,
+                "gy": 8,
+                "cx": 8,
+                "cy": 8,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "0bc6bb73f1661284",
+        "type": "ui_group",
+        "name": "Watch-Dog 3",
+        "tab": "e433dc0601e6f06b",
+        "order": 10,
+        "disp": false,
+        "width": 8,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "9124a6bbd4256310",
+        "type": "ui_group",
+        "name": "Watch-Dog 1",
+        "tab": "e433dc0601e6f06b",
+        "order": 8,
+        "disp": false,
+        "width": 8,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "9de53b32e9ef336f",
+        "type": "ui_group",
+        "name": "Watch-Dog 2",
+        "tab": "e433dc0601e6f06b",
+        "order": 9,
+        "disp": false,
+        "width": 8,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "2e34f0e1034cfafb",
+        "type": "ui_group",
+        "name": "Equipment Status",
+        "tab": "e433dc0601e6f06b",
+        "order": 4,
+        "disp": false,
+        "width": 24,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ui_group_xiao_cam",
+        "type": "ui_group",
+        "name": "XIAO ESP32S3 Sense",
+        "tab": "ui_tab_xiao_esp32s3",
+        "order": 1,
+        "disp": false,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "ui_tab_xiao_esp32s3",
+        "type": "ui_tab",
+        "name": "XIAO ESP32S3",
+        "icon": "videocam",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "9527ec6f7f6a0ff7",
+        "type": "ui_template",
+        "z": "109eef104a1e2211",
+        "group": "82f282cd5c290d61",
+        "name": "Global CSS & Dark Theme",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "format": "<style>\n    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@500;600;700&display=swap');\n\n    body.md-default-theme, body, md-content {\n        background-color: #0d1017 !important;\n        color: #e6edf3 !important;\n        font-family: 'Inter', 'Roboto', sans-serif !important;\n    }\n\n    md-toolbar {\n        background: #141923 !important;\n        border-bottom: 1px solid #242b3d !important;\n        box-shadow: 0 2px 10px rgba(0,0,0,0.4) !important;\n    }\n\n    /* Full HD 1920x1080 symmetrical lock (24 cols = 1768px + 2*8px padding = 1784px) */\n    .masonry-container {\n        max-width: 1790px !important;\n        margin: 0 auto !important;\n    }\n\n    @media (max-width: 1789px) {\n        .masonry-container {\n            max-width: 100% !important;\n        }\n        .masonry-container > ui-card-panel {\n            max-width: calc(100vw - 16px) !important;\n        }\n    }\n\n    .nr-dashboard-cardpanel {\n        background-color: transparent !important;\n        border: none !important;\n        box-shadow: none !important;\n    }\n\n    .nr-dashboard-cardpanel md-card.nr-dashboard-template {\n        background-color: transparent !important;\n        padding: 0 !important;\n        margin: 0 !important;\n        overflow: hidden !important;\n        height: 100% !important;\n        box-shadow: none !important;\n        border-radius: 12px !important;\n    }\n\n    .tech-font {\n        font-family: 'Roboto Mono', monospace !important;\n    }\n\n    /* Shared unified card shell */\n    .w-card {\n        height: 100%;\n        box-sizing: border-box;\n        padding: 14px 16px;\n        background: linear-gradient(155deg, #171c28 0%, #11151f 100%);\n        border: 1px solid #252c3d;\n        border-radius: 12px;\n        color: #e6edf3;\n        display: flex;\n        flex-direction: column;\n        justify-content: space-between;\n        box-shadow: 0 6px 18px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.04);\n    }\n\n    .w-card-header {\n        display: flex;\n        justify-content: space-between;\n        align-items: center;\n        padding-bottom: 10px;\n        margin-bottom: 10px;\n        border-bottom: 1px solid rgba(255,255,255,0.06);\n        gap: 8px;\n    }\n\n    .w-title {\n        font-size: 0.98em;\n        font-weight: 700;\n        letter-spacing: 0.02em;\n        display: flex;\n        align-items: center;\n        gap: 8px;\n        color: #f0f6fc;\n    }\n\n    .w-header-right {\n        display: flex;\n        align-items: center;\n        gap: 6px;\n    }\n\n    .w-ip {\n        font-size: 0.78em;\n        color: #8b949e;\n        font-family: 'Roboto Mono', monospace;\n        background: rgba(0,0,0,0.28);\n        border: 1px solid rgba(255,255,255,0.06);\n        padding: 3px 8px;\n        border-radius: 6px;\n    }\n\n    .w-badge {\n        font-size: 0.72em;\n        font-weight: 700;\n        font-family: 'Roboto Mono', monospace;\n        padding: 3px 8px;\n        border-radius: 999px;\n        letter-spacing: 0.04em;\n        text-transform: uppercase;\n        display: inline-flex;\n        align-items: center;\n        gap: 5px;\n    }\n    .w-badge.on { background: rgba(0,230,118,0.14); color: #00e676; border: 1px solid rgba(0,230,118,0.35); }\n    .w-badge.warn { background: rgba(255,202,40,0.14); color: #ffca28; border: 1px solid rgba(255,202,40,0.35); }\n    .w-badge.off { background: rgba(255,82,82,0.14); color: #ff5252; border: 1px solid rgba(255,82,82,0.35); }\n    .w-badge.muted { background: rgba(139,148,158,0.14); color: #8b949e; border: 1px solid rgba(139,148,158,0.25); }\n    .w-badge.info { background: rgba(0,188,212,0.14); color: #00bcd4; border: 1px solid rgba(0,188,212,0.35); }\n    .w-badge.print { background: rgba(171,71,188,0.18); color: #ce93d8; border: 1px solid rgba(171,71,188,0.4); }\n\n    .w-dot {\n        width: 7px;\n        height: 7px;\n        border-radius: 50%;\n        display: inline-block;\n        background: currentColor;\n    }\n\n    .w-metric-row {\n        display: flex;\n        justify-content: space-between;\n        align-items: center;\n        margin-bottom: 5px;\n        font-size: 0.88em;\n    }\n    .w-metric-label {\n        color: #9aa4b2;\n        font-weight: 500;\n        display: flex;\n        align-items: center;\n        gap: 7px;\n    }\n    .w-metric-val {\n        color: #f0f6fc;\n        font-weight: 600;\n        font-family: 'Roboto Mono', monospace;\n    }\n\n    .w-bar-bg {\n        width: 100%;\n        height: 9px;\n        background: rgba(0,0,0,0.42);\n        border-radius: 5px;\n        overflow: hidden;\n        border: 1px solid rgba(255,255,255,0.04);\n        margin-bottom: 10px;\n    }\n    .w-bar-fill {\n        height: 100%;\n        border-radius: 5px;\n        transition: width 0.5s ease, background 0.5s ease;\n    }\n\n    .w-footer {\n        padding-top: 6px;\n        border-top: 1px solid rgba(255,255,255,0.04);\n        font-size: 0.65em;\n        color: #586375;\n        text-align: center;\n        letter-spacing: 0.18em;\n        text-transform: uppercase;\n    }\n</style>",
+        "templateScope": "global",
+        "x": 830,
+        "y": 160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c1d8747ddc2a5bcd",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "IP",
+        "topic": "rpi3/status/ip",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 40,
+        "wires": [
+            [
+                "4d4b1732b6f00df2"
+            ]
+        ]
+    },
+    {
+        "id": "fd63fc6d59d54656",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "Temp",
+        "topic": "rpi3/status/temp",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 100,
+        "wires": [
+            [
+                "4d4b1732b6f00df2"
+            ]
+        ]
+    },
+    {
+        "id": "b1ea3e50f9b9b466",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "Mem",
+        "topic": "rpi3/status/mem",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 160,
+        "wires": [
+            [
+                "4d4b1732b6f00df2"
+            ]
+        ]
+    },
+    {
+        "id": "ed4ded116bcef223",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "Disk",
+        "topic": "rpi3/status/disk",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 220,
+        "wires": [
+            [
+                "4d4b1732b6f00df2"
+            ]
+        ]
+    },
+    {
+        "id": "719a32013301a878",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "CPU",
+        "topic": "rpi3/status/cpu",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 280,
+        "wires": [
+            [
+                "4d4b1732b6f00df2"
+            ]
+        ]
+    },
+    {
+        "id": "4d4b1732b6f00df2",
+        "type": "function",
+        "z": "109eef104a1e2211",
+        "name": "Process RPi 3",
+        "func": "var t = msg.topic.split('/').pop();\nvar payload = msg.payload.toString().trim();\nvar val = 0;\n\nif (t === 'cpu') {\n    let match = payload.match(/([\\d.]+)/);\n    val = match ? Math.min(Number(match[1]), 100).toFixed(1) : \"0.0\";\n} else if (t === 'temp') {\n    let match = payload.match(/([\\d.]+)/);\n    val = match ? Number(match[1]) : 0;\n} else if (t === 'mem' || t === 'disk') {\n    let match = payload.match(/(\\d+(\\.\\d+)?)%/);\n    val = match ? Number(match[1]) : 0;\n} else if (t === 'ip') {\n    val = payload;\n} \n\nflow.set('rpi3_' + t, val);\n\nlet stats = global.get(\"serverStats\") || {};\nstats[\"rpi3\"] = {\n    cpu: Number(flow.get('rpi3_cpu') || 0),\n    temp: flow.get('rpi3_temp') || 0,\n    mem: Number(flow.get('rpi3_mem') || 0),\n    disk: Number(flow.get('rpi3_disk') || 0),\n    ip: flow.get('rpi3_ip') || '---',\n    status: \"ONLINE\",\n    statusClass: \"on\",\n    online: true,\n    lastUpdate: Date.now()\n};\nglobal.set(\"serverStats\", stats);\nmsg.payload = stats[\"rpi3\"];\nreturn msg;\n",
+        "outputs": 1,
+        "x": 360,
+        "y": 160,
+        "wires": [
+            [
+                "6801a22f106b0e18"
+            ]
+        ]
+    },
+    {
+        "id": "6801a22f106b0e18",
+        "type": "ui_template",
+        "z": "109eef104a1e2211",
+        "group": "b982959dc6cd8d0a",
+        "name": "RPi 3 Card",
+        "width": 8,
+        "height": 6,
+        "format": "<div class=\"w-card\">\n    <div>\n        <div class=\"w-card-header\">\n            <div class=\"w-title\"><i class=\"fa fa-linux\" style=\"color: #ffa726;\"></i> RPi 3</div>\n            <div class=\"w-header-right\">\n                <span class=\"w-ip\">{{msg.payload.ip || '---'}}</span>\n                <span class=\"w-badge {{msg.payload.statusClass || 'muted'}}\">\n                    <span class=\"w-dot\"></span> {{msg.payload.status || 'WAIT'}}\n                </span>\n            </div>\n        </div>\n\n        <div>\n            <div class=\"w-metric-row\">\n                <div class=\"w-metric-label\"><i class=\"fa fa-microchip\" style=\"color: #00e676;\"></i> CPU Load</div>\n                <div class=\"w-metric-val\">{{msg.payload.cpu || 0}}%</div>\n            </div>\n            <div class=\"w-bar-bg\">\n                <div class=\"w-bar-fill\" ng-style=\"{'width': ((msg.payload.cpu > 100 ? 100 : msg.payload.cpu) || 0) + '%', 'background': msg.payload.cpu > 80 ? 'linear-gradient(90deg, #ff5252, #ff1744)' : (msg.payload.cpu > 60 ? 'linear-gradient(90deg, #ffb300, #ffca28)' : 'linear-gradient(90deg, #00b09b, #00e676)')}\"></div>\n            </div>\n        </div>\n\n    <div>\n        <div class=\"w-metric-row\">\n            <div class=\"w-metric-label\"><i class=\"fa fa-thermometer-half\" style=\"color: #00bcd4;\"></i> SoC Temp</div>\n            <div class=\"w-metric-val\">{{msg.payload.temp || 0}}°C</div>\n        </div>\n        <div class=\"w-bar-bg\">\n            <div class=\"w-bar-fill\" ng-style=\"{'width': ((msg.payload.temp > 100 ? 100 : msg.payload.temp) || 0) + '%', 'background': msg.payload.temp > 70 ? 'linear-gradient(90deg, #ff5252, #ff1744)' : (msg.payload.temp > 55 ? 'linear-gradient(90deg, #ffb300, #ffca28)' : 'linear-gradient(90deg, #00acc1, #00e5ff)')}\"></div>\n        </div>\n    </div>\n\n        <div>\n            <div class=\"w-metric-row\">\n                <div class=\"w-metric-label\"><i class=\"fa fa-server\" style=\"color: #ab47bc;\"></i> Memory</div>\n                <div class=\"w-metric-val\">{{msg.payload.mem || 0}}%</div>\n            </div>\n            <div class=\"w-bar-bg\">\n                <div class=\"w-bar-fill\" ng-style=\"{'width': ((msg.payload.mem > 100 ? 100 : msg.payload.mem) || 0) + '%', 'background': msg.payload.mem > 85 ? 'linear-gradient(90deg, #ff5252, #ff1744)' : (msg.payload.mem > 70 ? 'linear-gradient(90deg, #ffb300, #ffca28)' : 'linear-gradient(90deg, #7b1fa2, #ba68c8)')}\"></div>\n            </div>\n        </div>\n\n        <div>\n            <div class=\"w-metric-row\">\n                <div class=\"w-metric-label\"><i class=\"fa fa-hdd-o\" style=\"color: #ff7043;\"></i> Storage</div>\n                <div class=\"w-metric-val\">{{msg.payload.disk || 0}}%</div>\n            </div>\n            <div class=\"w-bar-bg\" style=\"margin-bottom: 4px;\">\n                <div class=\"w-bar-fill\" ng-style=\"{'width': ((msg.payload.disk > 100 ? 100 : msg.payload.disk) || 0) + '%', 'background': msg.payload.disk > 85 ? 'linear-gradient(90deg, #ff5252, #ff1744)' : (msg.payload.disk > 70 ? 'linear-gradient(90deg, #ffb300, #ffca28)' : 'linear-gradient(90deg, #e64a19, #ff8a65)')}\"></div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"w-footer\">\n        <i class=\"fa fa-cogs\"></i> DESIGNED BY WARTRONICK · 2026\n    </div>\n</div>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 570,
+        "y": 160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5d0eafd61fba21a5",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "IP",
+        "topic": "rpi4/status/ip",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 360,
+        "wires": [
+            [
+                "83bff98db9ad5f36"
+            ]
+        ]
+    },
+    {
+        "id": "5894d2effa2d859c",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "Temp",
+        "topic": "rpi4/status/temp",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 420,
+        "wires": [
+            [
+                "83bff98db9ad5f36"
+            ]
+        ]
+    },
+    {
+        "id": "f9b62ee871969240",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "Mem",
+        "topic": "rpi4/status/mem",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 480,
+        "wires": [
+            [
+                "83bff98db9ad5f36"
+            ]
+        ]
+    },
+    {
+        "id": "ccada4911852cfeb",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "Disk",
+        "topic": "rpi4/status/disk",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 540,
+        "wires": [
+            [
+                "83bff98db9ad5f36"
+            ]
+        ]
+    },
+    {
+        "id": "7daa3c5de4e5e902",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "CPU",
+        "topic": "rpi4/status/cpu",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 600,
+        "wires": [
+            [
+                "83bff98db9ad5f36"
+            ]
+        ]
+    },
+    {
+        "id": "83bff98db9ad5f36",
+        "type": "function",
+        "z": "109eef104a1e2211",
+        "name": "Process RPi 4",
+        "func": "var t = msg.topic.split('/').pop();\nvar payload = msg.payload.toString().trim();\nvar val = 0;\n\nif (t === 'cpu') {\n    let match = payload.match(/([\\d.]+)/);\n    val = match ? Math.min(Number(match[1]), 100).toFixed(1) : \"0.0\";\n} else if (t === 'temp') {\n    let match = payload.match(/([\\d.]+)/);\n    val = match ? Number(match[1]) : 0;\n} else if (t === 'mem' || t === 'disk') {\n    let match = payload.match(/(\\d+(\\.\\d+)?)%/);\n    val = match ? Number(match[1]) : 0;\n} else if (t === 'ip') {\n    val = payload;\n} \n\nflow.set('rpi4_' + t, val);\n\nlet stats = global.get(\"serverStats\") || {};\nstats[\"rpi4\"] = {\n    cpu: Number(flow.get('rpi4_cpu') || 0),\n    temp: flow.get('rpi4_temp') || 0,\n    mem: Number(flow.get('rpi4_mem') || 0),\n    disk: Number(flow.get('rpi4_disk') || 0),\n    ip: flow.get('rpi4_ip') || '---',\n    status: \"ONLINE\",\n    statusClass: \"on\",\n    online: true,\n    lastUpdate: Date.now()\n};\nglobal.set(\"serverStats\", stats);\nmsg.payload = stats[\"rpi4\"];\nreturn msg;\n",
+        "outputs": 1,
+        "x": 360,
+        "y": 480,
+        "wires": [
+            [
+                "677f4e7a73e962e9"
+            ]
+        ]
+    },
+    {
+        "id": "677f4e7a73e962e9",
+        "type": "ui_template",
+        "z": "109eef104a1e2211",
+        "group": "82f282cd5c290d61",
+        "name": "RPi 4 Card",
+        "width": 8,
+        "height": 6,
+        "format": "<div class=\"w-card\">\n    <div>\n        <div class=\"w-card-header\">\n            <div class=\"w-title\"><i class=\"fa fa-linux\" style=\"color: #ffa726;\"></i> RPi 4</div>\n            <div class=\"w-header-right\">\n                <span class=\"w-ip\">{{msg.payload.ip || '---'}}</span>\n                <span class=\"w-badge {{msg.payload.statusClass || 'muted'}}\">\n                    <span class=\"w-dot\"></span> {{msg.payload.status || 'WAIT'}}\n                </span>\n            </div>\n        </div>\n\n        <div>\n            <div class=\"w-metric-row\">\n                <div class=\"w-metric-label\"><i class=\"fa fa-microchip\" style=\"color: #00e676;\"></i> CPU Load</div>\n                <div class=\"w-metric-val\">{{msg.payload.cpu || 0}}%</div>\n            </div>\n            <div class=\"w-bar-bg\">\n                <div class=\"w-bar-fill\" ng-style=\"{'width': ((msg.payload.cpu > 100 ? 100 : msg.payload.cpu) || 0) + '%', 'background': msg.payload.cpu > 80 ? 'linear-gradient(90deg, #ff5252, #ff1744)' : (msg.payload.cpu > 60 ? 'linear-gradient(90deg, #ffb300, #ffca28)' : 'linear-gradient(90deg, #00b09b, #00e676)')}\"></div>\n            </div>\n        </div>\n\n    <div>\n        <div class=\"w-metric-row\">\n            <div class=\"w-metric-label\"><i class=\"fa fa-thermometer-half\" style=\"color: #00bcd4;\"></i> SoC Temp</div>\n            <div class=\"w-metric-val\">{{msg.payload.temp || 0}}°C</div>\n        </div>\n        <div class=\"w-bar-bg\">\n            <div class=\"w-bar-fill\" ng-style=\"{'width': ((msg.payload.temp > 100 ? 100 : msg.payload.temp) || 0) + '%', 'background': msg.payload.temp > 70 ? 'linear-gradient(90deg, #ff5252, #ff1744)' : (msg.payload.temp > 55 ? 'linear-gradient(90deg, #ffb300, #ffca28)' : 'linear-gradient(90deg, #00acc1, #00e5ff)')}\"></div>\n        </div>\n    </div>\n\n        <div>\n            <div class=\"w-metric-row\">\n                <div class=\"w-metric-label\"><i class=\"fa fa-server\" style=\"color: #ab47bc;\"></i> Memory</div>\n                <div class=\"w-metric-val\">{{msg.payload.mem || 0}}%</div>\n            </div>\n            <div class=\"w-bar-bg\">\n                <div class=\"w-bar-fill\" ng-style=\"{'width': ((msg.payload.mem > 100 ? 100 : msg.payload.mem) || 0) + '%', 'background': msg.payload.mem > 85 ? 'linear-gradient(90deg, #ff5252, #ff1744)' : (msg.payload.mem > 70 ? 'linear-gradient(90deg, #ffb300, #ffca28)' : 'linear-gradient(90deg, #7b1fa2, #ba68c8)')}\"></div>\n            </div>\n        </div>\n\n        <div>\n            <div class=\"w-metric-row\">\n                <div class=\"w-metric-label\"><i class=\"fa fa-hdd-o\" style=\"color: #ff7043;\"></i> Storage</div>\n                <div class=\"w-metric-val\">{{msg.payload.disk || 0}}%</div>\n            </div>\n            <div class=\"w-bar-bg\" style=\"margin-bottom: 4px;\">\n                <div class=\"w-bar-fill\" ng-style=\"{'width': ((msg.payload.disk > 100 ? 100 : msg.payload.disk) || 0) + '%', 'background': msg.payload.disk > 85 ? 'linear-gradient(90deg, #ff5252, #ff1744)' : (msg.payload.disk > 70 ? 'linear-gradient(90deg, #ffb300, #ffca28)' : 'linear-gradient(90deg, #e64a19, #ff8a65)')}\"></div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"w-footer\">\n        <i class=\"fa fa-cogs\"></i> DESIGNED BY WARTRONICK · 2026\n    </div>\n</div>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 570,
+        "y": 480,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3bf0b57482d268d3",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "IP",
+        "topic": "oracle/status/ip",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 680,
+        "wires": [
+            [
+                "dc9d59d890a78b84"
+            ]
+        ]
+    },
+    {
+        "id": "ed3e7c68aeec400c",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "Mem",
+        "topic": "oracle/status/mem",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 740,
+        "wires": [
+            [
+                "dc9d59d890a78b84"
+            ]
+        ]
+    },
+    {
+        "id": "4386099bd536df09",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "Disk",
+        "topic": "oracle/status/disk",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 800,
+        "wires": [
+            [
+                "dc9d59d890a78b84"
+            ]
+        ]
+    },
+    {
+        "id": "486bf16260f7be19",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "CPU",
+        "topic": "oracle/status/cpu",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 860,
+        "wires": [
+            [
+                "dc9d59d890a78b84"
+            ]
+        ]
+    },
+    {
+        "id": "dc9d59d890a78b84",
+        "type": "function",
+        "z": "109eef104a1e2211",
+        "name": "Process Oracle",
+        "func": "var t = msg.topic.split('/').pop();\nvar payload = msg.payload.toString().trim();\nvar val = 0;\n\nif (t === 'cpu') {\n    let match = payload.match(/([\\d.]+)/);\n    val = match ? Math.min(Number(match[1]), 100).toFixed(1) : \"0.0\";\n} else if (t === 'mem' || t === 'disk') {\n    let match = payload.match(/(\\d+(\\.\\d+)?)%/);\n    val = match ? Number(match[1]) : 0;\n} else if (t === 'ip') {\n    val = payload;\n} else if (t === 'uptime') {\n    let totalHours = parseFloat(payload) || 0;\n    val = totalHours;\n} \n\nflow.set('oracle_' + t, val);\n\nlet totalHours = Number(flow.get('oracle_uptime') || 0);\nlet brtStr = new Date().toLocaleTimeString('en-GB', { timeZone: 'America/Sao_Paulo', hour12: false });\nlet brtParts = brtStr.split(':').map(Number);\nlet dayHours = (brtParts[0] || 0) + (brtParts[1] || 0) / 60 + (brtParts[2] || 0) / 3600;\nlet cycleHours = Math.min(totalHours, dayHours);\nlet cyclePct = Math.min(100, Math.max(0, (cycleHours / 24) * 100));\nlet uptimeFmt = totalHours >= 24\n    ? Math.floor(totalHours / 24) + \"d \" + (totalHours % 24).toFixed(1) + \"h\"\n    : totalHours.toFixed(1) + \"h\";\nlet stats = global.get(\"serverStats\") || {};\nstats[\"oracle\"] = {\n    cpu: Number(flow.get('oracle_cpu') || 0),\n    mem: Number(flow.get('oracle_mem') || 0),\n    disk: Number(flow.get('oracle_disk') || 0),\n    ip: flow.get('oracle_ip') || '---',\n    uptimeHours: totalHours,\n    uptimeTotal: uptimeFmt,\n    uptimeDailyLabel: cycleHours.toFixed(1) + \"h / 24h (\" + uptimeFmt + \" total)\",\n    uptimeDailyPct: cyclePct.toFixed(1),\n    status: \"ONLINE\",\n    statusClass: \"on\",\n    online: true,\n    lastUpdate: Date.now()\n};\nglobal.set(\"serverStats\", stats);\nmsg.payload = stats[\"oracle\"];\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 800,
+        "wires": [
+            [
+                "efdc0df7cdca8193"
+            ]
+        ]
+    },
+    {
+        "id": "efdc0df7cdca8193",
+        "type": "ui_template",
+        "z": "109eef104a1e2211",
+        "group": "3f2c658cbf5a22c6",
+        "name": "Oracle Cloud Card",
+        "width": 8,
+        "height": 6,
+        "format": "<div class=\"w-card\">\n    <div>\n        <div class=\"w-card-header\">\n            <div class=\"w-title\"><i class=\"fa fa-cloud\" style=\"color: #ffa726;\"></i> Oracle Cloud</div>\n            <div class=\"w-header-right\">\n                <span class=\"w-ip\">{{msg.payload.ip || '---'}}</span>\n                <span class=\"w-badge {{msg.payload.statusClass || 'muted'}}\">\n                    <span class=\"w-dot\"></span> {{msg.payload.status || 'WAIT'}}\n                </span>\n            </div>\n        </div>\n\n        <div>\n            <div class=\"w-metric-row\">\n                <div class=\"w-metric-label\"><i class=\"fa fa-microchip\" style=\"color: #00e676;\"></i> CPU Load</div>\n                <div class=\"w-metric-val\">{{msg.payload.cpu || 0}}%</div>\n            </div>\n            <div class=\"w-bar-bg\">\n                <div class=\"w-bar-fill\" ng-style=\"{'width': ((msg.payload.cpu > 100 ? 100 : msg.payload.cpu) || 0) + '%', 'background': msg.payload.cpu > 80 ? 'linear-gradient(90deg, #ff5252, #ff1744)' : (msg.payload.cpu > 60 ? 'linear-gradient(90deg, #ffb300, #ffca28)' : 'linear-gradient(90deg, #00b09b, #00e676)')}\"></div>\n            </div>\n        </div>\n\n    <div>\n        <div class=\"w-metric-row\">\n            <div class=\"w-metric-label\"><i class=\"fa fa-clock-o\" style=\"color: #00bcd4;\"></i> 24h Cycle Uptime</div>\n            <div class=\"w-metric-val\" style=\"font-size: 0.8em;\">{{msg.payload.uptimeDailyLabel || '0.0h / 24h'}}</div>\n        </div>\n        <div class=\"w-bar-bg\">\n            <div class=\"w-bar-fill\" ng-style=\"{'width': (msg.payload.uptimeDailyPct || 0) + '%', 'background': 'linear-gradient(90deg, #0097a7, #00e5ff)'}\"></div>\n        </div>\n    </div>\n\n        <div>\n            <div class=\"w-metric-row\">\n                <div class=\"w-metric-label\"><i class=\"fa fa-server\" style=\"color: #ab47bc;\"></i> Memory</div>\n                <div class=\"w-metric-val\">{{msg.payload.mem || 0}}%</div>\n            </div>\n            <div class=\"w-bar-bg\">\n                <div class=\"w-bar-fill\" ng-style=\"{'width': ((msg.payload.mem > 100 ? 100 : msg.payload.mem) || 0) + '%', 'background': msg.payload.mem > 85 ? 'linear-gradient(90deg, #ff5252, #ff1744)' : (msg.payload.mem > 70 ? 'linear-gradient(90deg, #ffb300, #ffca28)' : 'linear-gradient(90deg, #7b1fa2, #ba68c8)')}\"></div>\n            </div>\n        </div>\n\n        <div>\n            <div class=\"w-metric-row\">\n                <div class=\"w-metric-label\"><i class=\"fa fa-hdd-o\" style=\"color: #ff7043;\"></i> Storage</div>\n                <div class=\"w-metric-val\">{{msg.payload.disk || 0}}%</div>\n            </div>\n            <div class=\"w-bar-bg\" style=\"margin-bottom: 4px;\">\n                <div class=\"w-bar-fill\" ng-style=\"{'width': ((msg.payload.disk > 100 ? 100 : msg.payload.disk) || 0) + '%', 'background': msg.payload.disk > 85 ? 'linear-gradient(90deg, #ff5252, #ff1744)' : (msg.payload.disk > 70 ? 'linear-gradient(90deg, #ffb300, #ffca28)' : 'linear-gradient(90deg, #e64a19, #ff8a65)')}\"></div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"w-footer\">\n        <i class=\"fa fa-cogs\"></i> DESIGNED BY WARTRONICK · 2026\n    </div>\n</div>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 580,
+        "y": 800,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5937f047c98193a8",
+        "type": "mqtt in",
+        "z": "109eef104a1e2211",
+        "name": "Uptime",
+        "topic": "oracle/status/uptime",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 110,
+        "y": 920,
+        "wires": [
+            [
+                "dc9d59d890a78b84"
+            ]
+        ]
+    },
+    {
+        "id": "inject_server_heartbeat",
+        "type": "inject",
+        "z": "109eef104a1e2211",
+        "name": "Heartbeat Check (15s)",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "15",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "0.5",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 200,
+        "y": 620,
+        "wires": [
+            [
+                "func_server_heartbeat"
+            ]
+        ]
+    },
+    {
+        "id": "func_server_heartbeat",
+        "type": "function",
+        "z": "109eef104a1e2211",
+        "name": "Check Host Heartbeats",
+        "func": "let stats = global.get(\"serverStats\") || {};\nlet now = Date.now();\n\nlet brtStr = new Date().toLocaleTimeString('en-GB', { timeZone: 'America/Sao_Paulo', hour12: false });\nlet brtParts = brtStr.split(':').map(Number);\nlet dayHours = (brtParts[0] || 0) + (brtParts[1] || 0) / 60 + (brtParts[2] || 0) / 3600;\n\nfunction evaluate(key, extraTemp) {\n    let s = stats[key] || { cpu: 0, mem: 0, disk: 0, ip: \"---\", lastUpdate: 0 };\n    if (extraTemp && s.temp === undefined) s.temp = 0;\n    let age = s.lastUpdate ? (now - s.lastUpdate) : Infinity;\n    if (age < 35000) {\n        s.status = \"ONLINE\";\n        s.statusClass = \"on\";\n        s.online = true;\n    } else if (age < 90000) {\n        s.status = \"STALE\";\n        s.statusClass = \"warn\";\n        s.online = true;\n    } else {\n        s.status = \"OFFLINE\";\n        s.statusClass = \"off\";\n        s.online = false;\n    }\n    if (key === \"oracle\") {\n        let totalHours = Number(s.uptimeHours || 0);\n        let cycleHours = Math.min(totalHours, dayHours);\n        let cyclePct = Math.min(100, Math.max(0, (cycleHours / 24) * 100));\n        let uptimeFmt = totalHours >= 24\n            ? Math.floor(totalHours / 24) + \"d \" + (totalHours % 24).toFixed(1) + \"h\"\n            : totalHours.toFixed(1) + \"h\";\n        s.uptimeTotal = uptimeFmt;\n        s.uptimeDailyLabel = cycleHours.toFixed(1) + \"h / 24h (\" + uptimeFmt + \" total)\";\n        s.uptimeDailyPct = cyclePct.toFixed(1);\n    }\n    stats[key] = s;\n    return { payload: s };\n}\n\nlet out = [evaluate(\"rpi3\", true), evaluate(\"rpi4\", true), evaluate(\"oracle\", false)];\nglobal.set(\"serverStats\", stats);\nreturn out;\n",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 620,
+        "wires": [
+            [
+                "6801a22f106b0e18"
+            ],
+            [
+                "677f4e7a73e962e9"
+            ],
+            [
+                "efdc0df7cdca8193"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_entrada_tuya",
+        "type": "mqtt in",
+        "z": "flow_painel_oficina",
+        "name": "Tuya Active MQTT In",
+        "topic": "tuya2mqtt/extra/device/active",
+        "qos": "2",
+        "datatype": "json",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 110,
+        "y": 240,
+        "wires": [
+            [
+                "switch_roteador"
+            ]
+        ]
+    },
+    {
+        "id": "switch_roteador",
+        "type": "switch",
+        "z": "flow_painel_oficina",
+        "name": "Device Router",
+        "property": "payload.name",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "regex",
+                "v": "Motion Sensor.*",
+                "vt": "str",
+                "case": true
+            },
+            {
+                "t": "regex",
+                "v": "Lâmpada.*|Led strip IoT",
+                "vt": "str",
+                "case": true
+            },
+            {
+                "t": "regex",
+                "v": "Bancada|Oficina",
+                "vt": "str",
+                "case": true
+            },
+            {
+                "t": "eq",
+                "v": "Wii-Fi Temperature & Humidity Sensor",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "Smart Meter WiFi Pro",
+                "vt": "str"
+            }
+        ],
+        "checkall": "false",
+        "repair": false,
+        "outputs": 5,
+        "x": 340,
+        "y": 240,
+        "wires": [
+            [
+                "func_presenca"
+            ],
+            [
+                "func_lampadas"
+            ],
+            [
+                "func_tomadas"
+            ],
+            [
+                "func_clima"
+            ],
+            [
+                "func_energia"
+            ]
+        ]
+    },
+    {
+        "id": "func_presenca",
+        "type": "function",
+        "z": "flow_painel_oficina",
+        "name": "Parse Motion Sensors",
+        "func": "if (!msg.payload || !msg.payload.data) return null;\n\nlet name = msg.payload.name;\nlet data = msg.payload.data;\nlet hora = new Date().toLocaleTimeString(\"pt-BR\", {timeZone: \"America/Sao_Paulo\", hour12: false});\n\nlet stats = global.get(\"sensorStats\") || {};\nlet prev = stats[name] || {};\nlet lastMotion = prev.lastMotion || \"Never\";\nlet isAlert = Boolean(prev.isAlert);\nlet info = prev.info || \"IDLE\";\n\nif (data[\"101\"] !== undefined) {\n    if (data[\"101\"] === \"pir\") {\n        info = \"DETECTED\";\n        isAlert = true;\n        lastMotion = hora;\n    } else {\n        info = \"IDLE\";\n        isAlert = false;\n    }\n}\n\nstats[name] = {\n    info: info,\n    sub: \"Last: \" + lastMotion + (data[\"102\"] !== undefined ? \" · Bat \" + data[\"102\"] : \"\"),\n    hora: hora,\n    lastMotion: lastMotion,\n    isAlert: isAlert,\n    isOn: isAlert,\n    isSleep: false,\n    conn: \"online\"\n};\nglobal.set(\"sensorStats\", stats);\nreturn { payload: true };\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 120,
+        "wires": [
+            [
+                "func_build_equipment_grid"
+            ]
+        ]
+    },
+    {
+        "id": "func_lampadas",
+        "type": "function",
+        "z": "flow_painel_oficina",
+        "name": "Parse Lighting (DP 20)",
+        "func": "if (!msg.payload || !msg.payload.data) return null;\n\nlet name = msg.payload.name;\nlet data = msg.payload.data;\nlet hora = new Date().toLocaleTimeString(\"pt-BR\", {timeZone: \"America/Sao_Paulo\", hour12: false});\n\nlet stats = global.get(\"sensorStats\") || {};\nlet prev = stats[name] || {};\nlet isOn = Boolean(prev.isOn);\nlet info = prev.info || \"STANDBY\";\n\nif (data[\"20\"] !== undefined) {\n    isOn = Boolean(data[\"20\"]);\n    info = isOn ? \"ON\" : \"OFF\";\n}\n\nstats[name] = {\n    info: info,\n    sub: isOn ? \"Powered On\" : (info === \"OFF\" ? \"Powered Off\" : \"Online · standby\"),\n    hora: hora,\n    isOn: isOn,\n    isAlert: false,\n    isSleep: false,\n    conn: \"online\"\n};\nglobal.set(\"sensorStats\", stats);\nreturn { payload: true };\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 660,
+        "y": 180,
+        "wires": [
+            [
+                "func_build_equipment_grid"
+            ]
+        ]
+    },
+    {
+        "id": "func_tomadas",
+        "type": "function",
+        "z": "flow_painel_oficina",
+        "name": "Parse Relays (DP 1)",
+        "func": "if (!msg.payload || !msg.payload.data) return null;\n\nlet name = msg.payload.name;\nlet data = msg.payload.data;\nlet hora = new Date().toLocaleTimeString(\"pt-BR\", {timeZone: \"America/Sao_Paulo\", hour12: false});\n\nlet stats = global.get(\"sensorStats\") || {};\nlet prev = stats[name] || {};\nlet isOn = Boolean(prev.isOn);\nlet info = prev.info || \"STANDBY\";\n\nif (data[\"1\"] !== undefined) {\n    isOn = Boolean(data[\"1\"]);\n    info = isOn ? \"ON\" : \"OFF\";\n}\n\nstats[name] = {\n    info: info,\n    sub: isOn ? \"Relay Active\" : (info === \"OFF\" ? \"Relay Off\" : \"Online · standby\"),\n    hora: hora,\n    isOn: isOn,\n    isAlert: false,\n    isSleep: false,\n    conn: \"online\"\n};\nglobal.set(\"sensorStats\", stats);\nreturn { payload: true };\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 650,
+        "y": 240,
+        "wires": [
+            [
+                "func_build_equipment_grid"
+            ]
+        ]
+    },
+    {
+        "id": "func_clima",
+        "type": "function",
+        "z": "flow_painel_oficina",
+        "name": "Parse Tuya Climate",
+        "func": "if (!msg.payload || !msg.payload.data) return null;\n\nlet name = msg.payload.name || \"Unknown\";\nlet data = msg.payload.data;\nlet hora = new Date().toLocaleTimeString(\"pt-BR\", {timeZone: \"America/Sao_Paulo\", hour12: false});\n\nlet stats = global.get(\"sensorStats\") || {};\nlet cur = stats[name] || { temp: null, hum: null };\n\nif (data[\"1\"] !== undefined) cur.temp = (data[\"1\"] / 10).toFixed(1);\nif (data[\"2\"] !== undefined) cur.hum = Math.round(Number(data[\"2\"]));\n\ncur.info = (cur.temp !== null ? cur.temp + \"°C\" : \"--°C\");\ncur.sub = (cur.hum !== null ? cur.hum + \"% RH\" : \"--%\");\ncur.hora = hora;\ncur.isOn = false;\ncur.isAlert = false;\ncur.isSleep = false;\ncur.conn = \"online\";\n\nstats[name] = cur;\nglobal.set(\"sensorStats\", stats);\nreturn { payload: true };\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 300,
+        "wires": [
+            [
+                "func_build_equipment_grid"
+            ]
+        ]
+    },
+    {
+        "id": "func_energia",
+        "type": "function",
+        "z": "flow_painel_oficina",
+        "name": "Parse Smart Meter",
+        "func": "if (!msg.payload || !msg.payload.data) return null;\n\nlet name = msg.payload.name || \"Unknown\";\nlet data = msg.payload.data;\nlet hora = new Date().toLocaleTimeString(\"pt-BR\", {timeZone: \"America/Sao_Paulo\", hour12: false});\n\nlet stats = global.get(\"sensorStats\") || {};\nlet cur = stats[name] || { volts: null, amps: null, watts: null };\n\nif (data[\"20\"] !== undefined) cur.volts = data[\"20\"] / 10;\nif (data[\"18\"] !== undefined) cur.amps = data[\"18\"] / 1000;\nif (data[\"19\"] !== undefined) cur.watts = data[\"19\"] / 10;\n\ncur.info = (cur.watts !== null && cur.watts !== undefined) ? Number(cur.watts).toFixed(1) + \" W\" : \"STANDBY\";\ncur.hora = hora;\ncur.isOn = Number(cur.watts || 0) > 5;\ncur.isAlert = false;\ncur.isSleep = false;\ncur.conn = \"online\";\n\nstats[name] = cur;\nglobal.set(\"sensorStats\", stats);\nreturn { payload: true };\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 360,
+        "wires": [
+            [
+                "func_build_equipment_grid"
+            ]
+        ]
+    },
+    {
+        "id": "ui_tabela_geral",
+        "type": "ui_template",
+        "z": "flow_painel_oficina",
+        "group": "2e34f0e1034cfafb",
+        "name": "Workshop Equipment View",
+        "order": 1,
+        "width": 24,
+        "height": 10,
+        "format": "<style>\n    .eq-wrap {\n        display: flex;\n        flex-direction: column;\n        justify-content: space-between;\n        gap: 7px;\n        flex: 1;\n    }\n    .eq-section {\n        display: flex;\n        flex-direction: column;\n        gap: 5px;\n    }\n    .eq-section + .eq-section {\n        padding-top: 7px;\n        border-top: 1px solid rgba(255,255,255,0.06);\n    }\n    .eq-sec-head {\n        display: flex;\n        justify-content: space-between;\n        align-items: center;\n        gap: 8px;\n        line-height: 1.2;\n    }\n    .eq-sec-title {\n        font-size: 0.70em;\n        font-weight: 700;\n        letter-spacing: 0.08em;\n        text-transform: uppercase;\n        color: #9aa5b4;\n        display: inline-flex;\n        align-items: center;\n        gap: 6px;\n    }\n    .eq-sec-meta {\n        font-family: 'Roboto Mono', monospace;\n        font-size: 0.67em;\n        color: #6e7681;\n    }\n    .eq-grid-ctrl {\n        display: grid;\n        grid-template-columns: repeat(8, minmax(0, 1fr));\n        gap: 8px;\n    }\n    .eq-grid-tele {\n        display: grid;\n        grid-template-columns: repeat(6, minmax(0, 1fr));\n        gap: 8px;\n    }\n    .eq-card.span-2 {\n        grid-column: span 2;\n    }\n    @media (max-width: 1550px) {\n        .eq-wrap { overflow-y: auto; max-height: calc(100% - 44px); }\n        .eq-grid-ctrl { grid-template-columns: repeat(4, minmax(0, 1fr)); }\n        .eq-grid-tele { grid-template-columns: repeat(3, minmax(0, 1fr)); }\n    }\n    @media (max-width: 820px) {\n        .eq-grid-ctrl { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n        .eq-grid-tele { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n    }\n\n    .eq-card {\n        background: rgba(255,255,255,0.03);\n        border: 1px solid #262e42;\n        border-left: 3px solid #3c465e;\n        border-radius: 9px;\n        padding: 7px 10px;\n        display: flex;\n        flex-direction: column;\n        justify-content: space-between;\n        min-height: 70px;\n        box-sizing: border-box;\n        transition: border-color 0.2s ease, background 0.2s ease;\n    }\n    .eq-card.cat-lighting { border-left-color: #ffb300; }\n    .eq-card.cat-power { border-left-color: #00e676; }\n    .eq-card.cat-rainmaker { border-left-color: #26a69a; }\n    .eq-card.cat-energy { border-left-color: #29b6f6; }\n    .eq-card.cat-climate { border-left-color: #26c6da; }\n    .eq-card.cat-sensor { border-left-color: #7e57c2; }\n    .eq-card.cat-security { border-left-color: #ff5252; }\n\n    .eq-card.state-on {\n        background: linear-gradient(145deg, rgba(0,230,118,0.09), rgba(255,255,255,0.02));\n        border-color: rgba(0,230,118,0.35);\n    }\n    .eq-card.cat-lighting.state-on {\n        background: linear-gradient(145deg, rgba(255,193,7,0.11), rgba(255,255,255,0.02));\n        border-color: rgba(255,193,7,0.45);\n    }\n    .eq-card.cat-rainmaker.state-on {\n        background: linear-gradient(145deg, rgba(38,166,154,0.13), rgba(255,255,255,0.02));\n        border-color: rgba(0,230,118,0.42);\n        border-left-color: #00e676;\n    }\n    .eq-card.cat-energy.state-on {\n        background: linear-gradient(145deg, rgba(41,182,246,0.09), rgba(255,255,255,0.02));\n        border-color: rgba(41,182,246,0.35);\n    }\n    .eq-card.state-alert {\n        background: linear-gradient(145deg, rgba(255,82,82,0.18), rgba(255,255,255,0.02));\n        border-color: #ff5252;\n    }\n\n    .eq-top {\n        display: flex;\n        justify-content: space-between;\n        align-items: center;\n        gap: 6px;\n        margin-bottom: 3px;\n    }\n    .eq-name {\n        font-size: 0.77em;\n        font-weight: 600;\n        color: #c9d1d9;\n        white-space: nowrap;\n        overflow: hidden;\n        text-overflow: ellipsis;\n        display: flex;\n        align-items: center;\n        gap: 5px;\n    }\n    .eq-toggle {\n        background: rgba(255,255,255,0.06);\n        border: 1px solid rgba(255,255,255,0.12);\n        color: #8b949e;\n        width: 22px;\n        height: 22px;\n        border-radius: 6px;\n        cursor: pointer;\n        display: inline-flex;\n        align-items: center;\n        justify-content: center;\n        font-size: 0.75em;\n        flex-shrink: 0;\n        transition: all 0.15s ease;\n    }\n    .eq-toggle:hover {\n        border-color: #00e676;\n        color: #fff;\n        background: rgba(0,230,118,0.18);\n    }\n    .eq-toggle.on {\n        background: rgba(0,230,118,0.2);\n        border-color: rgba(0,230,118,0.55);\n        color: #00e676;\n    }\n\n    .eq-master-off {\n        background: rgba(255,82,82,0.14);\n        border: 1px solid rgba(255,82,82,0.45);\n        color: #ff8a80;\n        font-family: 'Roboto Mono', monospace;\n        font-size: 0.72em;\n        font-weight: 700;\n        letter-spacing: 0.04em;\n        padding: 4px 10px;\n        border-radius: 999px;\n        cursor: pointer;\n        display: inline-flex;\n        align-items: center;\n        gap: 5px;\n        transition: all 0.15s ease;\n    }\n    .eq-master-off:hover {\n        background: rgba(255,82,82,0.3);\n        border-color: #ff5252;\n        color: #fff;\n    }\n    .eq-master-off:active {\n        transform: scale(0.97);\n    }\n\n    .eq-val {\n        font-family: 'Roboto Mono', monospace;\n        font-size: 0.96em;\n        font-weight: 700;\n        color: #f0f6fc;\n        line-height: 1.15;\n    }\n    .eq-val.v-on { color: #00e676; }\n    .eq-card.cat-lighting .eq-val.v-on { color: #ffd54f; }\n    .eq-card.cat-energy .eq-val.v-on { color: #4fc3f7; }\n    .eq-val.v-off { color: #6e7681; }\n    .eq-val.v-alert { color: #ff5252; }\n    .eq-val.v-sleep { color: #8b949e; font-size: 0.8em; }\n\n    .eq-bot {\n        display: flex;\n        justify-content: space-between;\n        align-items: center;\n        gap: 4px;\n        margin-top: 3px;\n        font-size: 0.65em;\n        color: #6e7681;\n    }\n    .eq-sub {\n        white-space: nowrap;\n        overflow: hidden;\n        text-overflow: ellipsis;\n    }\n    .eq-time {\n        font-family: 'Roboto Mono', monospace;\n        flex-shrink: 0;\n        color: #586375;\n    }\n</style>\n\n<div class=\"w-card\" style=\"padding: 10px 14px;\">\n    <div class=\"w-card-header\" style=\"margin-bottom: 8px; padding-bottom: 7px;\">\n        <div class=\"w-title\">\n            <i class=\"fa fa-th-large\" style=\"color: #00bcd4;\"></i> Workshop Equipment Status\n        </div>\n        <div class=\"w-header-right\">\n            <span class=\"w-badge info\">\n                <i class=\"fa fa-lightbulb-o\"></i> {{msg.payload.summary.lightsOn || 0}}/{{msg.payload.summary.lightsTotal || 6}} Lights\n            </span>\n            <span class=\"w-badge on\">\n                <i class=\"fa fa-bolt\"></i> {{msg.payload.summary.wattsText || '-- W'}}\n            </span>\n            <span class=\"w-badge\" ng-class=\"msg.payload.summary.motionAlert ? 'off' : 'muted'\">\n                <i class=\"fa fa-shield\"></i> {{msg.payload.summary.motionAlert ? 'MOTION ALERT' : 'PERIMETER CLEAR'}}\n            </span>\n            <button class=\"eq-master-off\"\n                    title=\"Turn OFF all 6 workshop lights\"\n                    ng-click=\"$event.stopPropagation(); send({payload: {kind: 'master_lights_off'}})\">\n                <i class=\"fa fa-power-off\"></i> ALL LIGHTS OFF\n            </button>\n            <span class=\"w-ip\">{{msg.payload.summary.updated || '--:--:--'}}</span>\n        </div>\n    </div>\n\n    <div class=\"eq-wrap\">\n        <div class=\"eq-section\">\n            <div class=\"eq-sec-head\">\n                <span class=\"eq-sec-title\">\n                    <i class=\"fa fa-lightbulb-o\" style=\"color: #ffb300;\"></i> Tuya Lighting &amp; Relays\n                </span>\n                <span class=\"eq-sec-meta\">{{msg.payload.summary.lightsOn || 0}}/{{msg.payload.summary.lightsTotal || 6}} Lights · {{msg.payload.summary.tuyaRelaysOn || 0}}/{{msg.payload.summary.tuyaRelaysTotal || 2}} Relays</span>\n            </div>\n            <div class=\"eq-grid-ctrl\">\n                <div class=\"eq-card cat-{{d.cat}}\"\n                     ng-class=\"{'state-on': d.isOn && !d.isAlert, 'state-alert': d.isAlert}\"\n                     ng-repeat=\"d in msg.payload.tuyaControls track by d.id\">\n                    <div class=\"eq-top\">\n                        <div class=\"eq-name\" title=\"{{d.name}}\">\n                            <i class=\"fa {{d.icon}}\" style=\"opacity: 0.85;\"></i> {{d.name}}\n                        </div>\n                        <button class=\"eq-toggle\"\n                                ng-if=\"d.controllable\"\n                                ng-class=\"{'on': d.isOn}\"\n                                title=\"Toggle {{d.name}}\"\n                                ng-click=\"$event.stopPropagation(); send({payload: {kind: d.kind, rawName: d.rawName, dp: d.dp, ch: d.ch, nextOn: !d.isOn}})\">\n                            <i class=\"fa fa-power-off\"></i>\n                        </button>\n                    </div>\n                    <div class=\"eq-val\"\n                         ng-class=\"{'v-alert': d.isAlert, 'v-on': d.isOn && !d.isAlert, 'v-off': d.stateLabel === 'OFF', 'v-sleep': d.isSleep || d.stateLabel === 'WAITING' || d.stateLabel === 'STANDBY'}\">\n                        {{d.stateLabel}}\n                    </div>\n                    <div class=\"eq-bot\">\n                        <span class=\"eq-sub\" title=\"{{d.subLabel}}\">{{d.subLabel}}</span>\n                        <span class=\"eq-time\">{{d.hora}}</span>\n                    </div>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"eq-section\">\n            <div class=\"eq-sec-head\">\n                <span class=\"eq-sec-title\">\n                    <i class=\"fa fa-microchip\" style=\"color: #00e676;\"></i> ESP RainMaker Relays (CH1–CH8)\n                </span>\n                <span class=\"eq-sec-meta\">{{msg.payload.summary.rmOn || 0}}/{{msg.payload.summary.rmTotal || 8}} Channels · home_lab/ch1..8</span>\n            </div>\n            <div class=\"eq-grid-ctrl\">\n                <div class=\"eq-card cat-{{d.cat}}\"\n                     ng-class=\"{'state-on': d.isOn && !d.isAlert, 'state-alert': d.isAlert}\"\n                     ng-repeat=\"d in msg.payload.rainmakerControls track by d.id\">\n                    <div class=\"eq-top\">\n                        <div class=\"eq-name\" title=\"{{d.name}}\">\n                            <i class=\"fa {{d.icon}}\" style=\"opacity: 0.85;\"></i> {{d.name}}\n                        </div>\n                        <button class=\"eq-toggle\"\n                                ng-if=\"d.controllable\"\n                                ng-class=\"{'on': d.isOn}\"\n                                title=\"Toggle {{d.name}}\"\n                                ng-click=\"$event.stopPropagation(); send({payload: {kind: d.kind, rawName: d.rawName, dp: d.dp, ch: d.ch, nextOn: !d.isOn}})\">\n                            <i class=\"fa fa-power-off\"></i>\n                        </button>\n                    </div>\n                    <div class=\"eq-val\"\n                         ng-class=\"{'v-alert': d.isAlert, 'v-on': d.isOn && !d.isAlert, 'v-off': d.stateLabel === 'OFF', 'v-sleep': d.isSleep || d.stateLabel === 'WAITING' || d.stateLabel === 'STANDBY'}\">\n                        {{d.stateLabel}}\n                    </div>\n                    <div class=\"eq-bot\">\n                        <span class=\"eq-sub\" title=\"{{d.subLabel}}\">{{d.subLabel}}</span>\n                        <span class=\"eq-time\">{{d.hora}}</span>\n                    </div>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"eq-section\">\n            <div class=\"eq-sec-head\">\n                <span class=\"eq-sec-title\">\n                    <i class=\"fa fa-area-chart\" style=\"color: #29b6f6;\"></i> Sensors, Smart Meter &amp; Security\n                </span>\n                <span class=\"eq-sec-meta\">Smart Meter · Climate · PIR Motion</span>\n            </div>\n            <div class=\"eq-grid-tele\">\n                <div class=\"eq-card cat-{{d.cat}}\"\n                     ng-class=\"{'state-on': d.isOn && !d.isAlert, 'state-alert': d.isAlert, 'span-2': d.span2}\"\n                     ng-repeat=\"d in msg.payload.telemetry track by d.id\">\n                    <div class=\"eq-top\">\n                        <div class=\"eq-name\" title=\"{{d.name}}\">\n                            <i class=\"fa {{d.icon}}\" style=\"opacity: 0.85;\"></i> {{d.name}}\n                        </div>\n                    </div>\n                    <div class=\"eq-val\"\n                         ng-class=\"{'v-alert': d.isAlert, 'v-on': d.isOn && !d.isAlert, 'v-off': d.stateLabel === 'OFF', 'v-sleep': d.isSleep || d.stateLabel === 'WAITING' || d.stateLabel === 'STANDBY'}\">\n                        {{d.stateLabel}}\n                    </div>\n                    <div class=\"eq-bot\">\n                        <span class=\"eq-sub\" title=\"{{d.subLabel}}\">{{d.subLabel}}</span>\n                        <span class=\"eq-time\">{{d.hora}}</span>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </div>\n</div>\n",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1040,
+        "y": 240,
+        "wires": [
+            [
+                "func_tuya_command"
+            ]
+        ]
+    },
+    {
+        "id": "ba65f5fbd56b46",
+        "type": "mqtt in",
+        "z": "flow_painel_oficina",
+        "name": "Rainmaker MQTT In",
+        "topic": "home_lab/#",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 330,
+        "y": 420,
+        "wires": [
+            [
+                "c1035d4cf0e541"
+            ]
+        ]
+    },
+    {
+        "id": "c1035d4cf0e541",
+        "type": "function",
+        "z": "flow_painel_oficina",
+        "name": "Parse Rainmaker",
+        "func": "let topic = msg.topic;\nlet payload = msg.payload;\nlet hora = new Date().toLocaleTimeString(\"pt-BR\", {timeZone: \"America/Sao_Paulo\", hour12: false});\n\nlet stats = global.get(\"sensorStats\") || {};\n\nif (topic === \"home_lab/sensor/temperature\") {\n    stats[\"Indoor Temp\"] = {\n        info: parseFloat(payload).toFixed(1) + \"°C\",\n        sub: \"ESP RainMaker\",\n        hora: hora,\n        conn: \"online\"\n    };\n} else if (topic === \"home_lab/sensor/pressure\") {\n    stats[\"Indoor Pressure\"] = {\n        info: parseFloat(payload).toFixed(0) + \" hPa\",\n        sub: \"Barometric\",\n        hora: hora,\n        conn: \"online\"\n    };\n} else if (topic === \"home_lab/sensor/humidity\") {\n    stats[\"Indoor Humidity\"] = {\n        info: parseFloat(payload).toFixed(0) + \"%\",\n        sub: \"Relative RH\",\n        hora: hora,\n        conn: \"online\"\n    };\n} else if (topic === \"home_lab/sensor/light\") {\n    stats[\"Indoor Light\"] = {\n        info: parseFloat(payload).toFixed(0) + \" lux\",\n        sub: \"Ambient LDR\",\n        hora: hora,\n        conn: \"online\"\n    };\n} else if (topic.startsWith(\"home_lab/ch\") && (topic.endsWith(\"/status\") || topic.endsWith(\"/set\"))) {\n    let chStr = topic.split('/')[1].replace(\"ch\", \"\");\n    let chNum = parseInt(chStr, 10);\n    if (isNaN(chNum)) return null;\n    let name = \"Rainmaker CH\" + chNum;\n    let pl = (payload !== undefined && payload !== null) ? payload.toString().trim().toUpperCase() : \"\";\n    let isOn = (pl === \"ON\" || pl === \"1\" || pl === \"TRUE\");\n    stats[name] = {\n        info: isOn ? \"ON\" : \"OFF\",\n        sub: \"GPIO Relay CH\" + chNum,\n        hora: hora,\n        isOn: isOn,\n        ch: chNum,\n        conn: \"online\"\n    };\n} else {\n    return null;\n}\n\nglobal.set(\"sensorStats\", stats);\nreturn { payload: true };\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 420,
+        "wires": [
+            [
+                "func_build_equipment_grid"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_tuya_passive",
+        "type": "mqtt in",
+        "z": "flow_painel_oficina",
+        "name": "Tuya Passive MQTT In",
+        "topic": "tuya2mqtt/extra/device/passive",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 140,
+        "y": 300,
+        "wires": [
+            [
+                "switch_roteador"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_tuya_snapshot",
+        "type": "mqtt in",
+        "z": "flow_painel_oficina",
+        "name": "Tuya Snapshot MQTT In",
+        "topic": "tuya2mqtt/extra/daemon/snapshot",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 500,
+        "wires": [
+            [
+                "func_tuya_snapshot"
+            ]
+        ]
+    },
+    {
+        "id": "func_tuya_snapshot",
+        "type": "function",
+        "z": "flow_painel_oficina",
+        "name": "Parse Tuya Snapshot",
+        "func": "if (!Array.isArray(msg.payload)) return null;\n\nlet stats = global.get(\"sensorStats\") || {};\nlet hora = new Date().toLocaleTimeString(\"pt-BR\", {timeZone: \"America/Sao_Paulo\", hour12: false});\n\nfor (const dev of msg.payload) {\n    if (!dev || !dev.name) continue;\n    let cur = stats[dev.name] || {};\n    let isOnline = dev.status === \"online\";\n    cur.conn = isOnline ? \"online\" : \"sleep\";\n    let hasLiveState = cur.info && ![\"WAITING\", \"STANDBY\", \"DEEP SLEEP\"].includes(cur.info);\n    if (!hasLiveState) {\n        cur.info = isOnline ? \"STANDBY\" : \"DEEP SLEEP\";\n        cur.isSleep = !isOnline;\n        cur.sub = isOnline ? \"Connected · standby\" : \"Sleep mode / battery\";\n        cur.hora = cur.hora || hora;\n    }\n    stats[dev.name] = cur;\n}\n\nglobal.set(\"sensorStats\", stats);\nreturn { payload: true };\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 500,
+        "wires": [
+            [
+                "func_build_equipment_grid"
+            ]
+        ]
+    },
+    {
+        "id": "inject_equipment_init",
+        "type": "inject",
+        "z": "flow_painel_oficina",
+        "name": "Init Equipment Grid",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "0.3",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 630,
+        "y": 500,
+        "wires": [
+            [
+                "func_build_equipment_grid"
+            ]
+        ]
+    },
+    {
+        "id": "func_build_equipment_grid",
+        "type": "function",
+        "z": "flow_painel_oficina",
+        "name": "Build Equipment Grid",
+        "func": "let stats = global.get(\"sensorStats\") || {};\nlet hora = new Date().toLocaleTimeString(\"pt-BR\", {timeZone: \"America/Sao_Paulo\", hour12: false});\n\nconst SWITCH_CATALOG = [\n    { key: \"Lâmpada A\", id: \"lamp_a\", name: \"Lamp A\", cat: \"lighting\", icon: \"fa-lightbulb-o\", rawName: \"Lâmpada A\", dp: \"20\", kind: \"tuya\" },\n    { key: \"Lâmpada B\", id: \"lamp_b\", name: \"Lamp B\", cat: \"lighting\", icon: \"fa-lightbulb-o\", rawName: \"Lâmpada B\", dp: \"20\", kind: \"tuya\" },\n    { key: \"Lâmpada C\", id: \"lamp_c\", name: \"Lamp C\", cat: \"lighting\", icon: \"fa-lightbulb-o\", rawName: \"Lâmpada C\", dp: \"20\", kind: \"tuya\" },\n    { key: \"Lâmpada D\", id: \"lamp_d\", name: \"Lamp D\", cat: \"lighting\", icon: \"fa-lightbulb-o\", rawName: \"Lâmpada D\", dp: \"20\", kind: \"tuya\" },\n    { key: \"Lâmpada RGB\", id: \"lamp_rgb\", name: \"RGB Lamp\", cat: \"lighting\", icon: \"fa-sun-o\", rawName: \"Lâmpada RGB\", dp: \"20\", kind: \"tuya\" },\n    { key: \"Led strip IoT\", id: \"led_strip\", name: \"LED Strip\", cat: \"lighting\", icon: \"fa-bolt\", rawName: \"Led strip IoT\", dp: \"20\", kind: \"tuya\" },\n    { key: \"Oficina\", id: \"relay_oficina\", name: \"Workshop Main\", cat: \"power\", icon: \"fa-plug\", rawName: \"Oficina\", dp: \"1\", kind: \"tuya\" },\n    { key: \"Bancada\", id: \"relay_bancada\", name: \"Workbench Relay\", cat: \"power\", icon: \"fa-wrench\", rawName: \"Bancada\", dp: \"1\", kind: \"tuya\" }\n];\n\nlet tuyaControls = [];\nlet rainmakerControls = [];\nlet lightsOn = 0;\nlet tuyaRelaysOn = 0;\nlet rmOn = 0;\n\nfor (const spec of SWITCH_CATALOG) {\n    let s = stats[spec.key] || {};\n    let stateLabel = s.info || \"WAITING\";\n    let isOn = Boolean(s.isOn);\n    let isSleep = Boolean(s.isSleep) || stateLabel === \"DEEP SLEEP\";\n    if (spec.cat === \"lighting\" && isOn) lightsOn++;\n    if (spec.cat === \"power\" && isOn) tuyaRelaysOn++;\n\n    tuyaControls.push({\n        id: spec.id,\n        name: spec.name,\n        cat: spec.cat,\n        icon: spec.icon,\n        stateLabel: stateLabel,\n        subLabel: s.sub || \"No event yet\",\n        hora: s.hora || \"--:--:--\",\n        isOn: isOn,\n        isAlert: false,\n        isSleep: isSleep,\n        controllable: true,\n        kind: spec.kind,\n        rawName: spec.rawName,\n        dp: spec.dp\n    });\n}\n\n// Always show all 8 Rainmaker relay channels sequentially (CH1 .. CH8)\nfor (let ch = 1; ch <= 8; ch++) {\n    let key = \"Rainmaker CH\" + ch;\n    let s = stats[key] || {};\n    let stateLabel = s.info || \"WAITING\";\n    let isOn = Boolean(s.isOn);\n    if (isOn) rmOn++;\n    rainmakerControls.push({\n        id: \"rm_ch_\" + ch,\n        name: \"Channel \" + ch,\n        cat: \"rainmaker\",\n        icon: \"fa-toggle-on\",\n        stateLabel: stateLabel,\n        subLabel: s.sub || (\"Rainmaker CH\" + ch),\n        hora: s.hora || \"--:--:--\",\n        isOn: isOn,\n        isAlert: false,\n        isSleep: stateLabel === \"WAITING\",\n        controllable: true,\n        kind: \"rainmaker\",\n        ch: ch\n    });\n}\n\n// Smart Meter (3 separate cards) + Tuya Climate (2 cards) + Rainmaker Sensors (4 cards) + Motion A/B (2 cards)\nlet meter = stats[\"Smart Meter WiFi Pro\"] || {};\nlet meterHora = meter.hora || \"--:--:--\";\nlet meterWait = meter.info === \"DEEP SLEEP\" ? \"DEEP SLEEP\" : \"WAITING\";\n\nlet wattsVal = (meter.watts !== null && meter.watts !== undefined)\n    ? Number(meter.watts).toFixed(1) + \" W\"\n    : (meter.watts === undefined && meter.info === \"STANDBY\" ? \"STANDBY\" : meterWait);\nlet ampsVal = (meter.amps !== null && meter.amps !== undefined)\n    ? Number(meter.amps).toFixed(2) + \" A\"\n    : (meter.info === \"STANDBY\" ? \"STANDBY\" : meterWait);\nlet voltsVal = (meter.volts !== null && meter.volts !== undefined)\n    ? Number(meter.volts).toFixed(1) + \" V\"\n    : (meter.info === \"STANDBY\" ? \"STANDBY\" : meterWait);\n\nlet tuyaCli = stats[\"Wii-Fi Temperature & Humidity Sensor\"] || {};\nlet tuyaHora = tuyaCli.hora || \"--:--:--\";\nlet tuyaDefault = tuyaCli.isSleep ? \"DEEP SLEEP\" : (tuyaCli.info === \"STANDBY\" ? \"STANDBY\" : \"WAITING\");\nlet tuyaSubDefault = tuyaCli.isSleep ? \"Tuya · battery sleep\" : \"Tuya Climate Sensor\";\n\nlet tuyaTempVal = (tuyaCli.temp !== null && tuyaCli.temp !== undefined) ? tuyaCli.temp + \"°C\" : tuyaDefault;\nlet tuyaHumVal = (tuyaCli.hum !== null && tuyaCli.hum !== undefined) ? tuyaCli.hum + \"%\" : tuyaDefault;\n\nlet rmTemp = stats[\"Indoor Temp\"] || {};\nlet rmHum = stats[\"Indoor Humidity\"] || {};\nlet rmPress = stats[\"Indoor Pressure\"] || {};\nlet rmLux = stats[\"Indoor Light\"] || {};\nlet motA = stats[\"Motion Sensor A\"] || {};\nlet motB = stats[\"Motion Sensor B\"] || {};\n\nlet motionAlert = Boolean(motA.isAlert || motB.isAlert);\n\nlet telemetry = [\n    {\n        id: \"meter_power\",\n        name: \"Smart Meter · Power\",\n        cat: \"energy\",\n        icon: \"fa-bolt\",\n        span2: true,\n        stateLabel: wattsVal,\n        subLabel: \"Active Power Load\",\n        hora: meterHora,\n        isOn: Number(meter.watts || 0) > 5,\n        isAlert: false,\n        isSleep: wattsVal === \"WAITING\" || wattsVal === \"STANDBY\" || wattsVal === \"DEEP SLEEP\"\n    },\n    {\n        id: \"meter_current\",\n        name: \"Smart Meter · Current\",\n        cat: \"energy\",\n        icon: \"fa-tachometer\",\n        span2: false,\n        stateLabel: ampsVal,\n        subLabel: \"Line Current\",\n        hora: meterHora,\n        isOn: Number(meter.amps || 0) > 0.05,\n        isAlert: false,\n        isSleep: ampsVal === \"WAITING\" || ampsVal === \"STANDBY\" || ampsVal === \"DEEP SLEEP\"\n    },\n    {\n        id: \"meter_voltage\",\n        name: \"Smart Meter · Voltage\",\n        cat: \"energy\",\n        icon: \"fa-plug\",\n        span2: false,\n        stateLabel: voltsVal,\n        subLabel: \"Mains Voltage\",\n        hora: meterHora,\n        isOn: Number(meter.volts || 0) > 50,\n        isAlert: false,\n        isSleep: voltsVal === \"WAITING\" || voltsVal === \"STANDBY\" || voltsVal === \"DEEP SLEEP\"\n    },\n    {\n        id: \"tuya_temp\",\n        name: \"Tuya Temp\",\n        cat: \"climate\",\n        icon: \"fa-thermometer-half\",\n        span2: false,\n        stateLabel: tuyaTempVal,\n        subLabel: tuyaSubDefault,\n        hora: tuyaHora,\n        isOn: tuyaCli.temp !== null && tuyaCli.temp !== undefined,\n        isAlert: false,\n        isSleep: tuyaTempVal === \"WAITING\" || tuyaTempVal === \"STANDBY\" || tuyaTempVal === \"DEEP SLEEP\"\n    },\n    {\n        id: \"tuya_hum\",\n        name: \"Tuya Humidity\",\n        cat: \"climate\",\n        icon: \"fa-tint\",\n        span2: false,\n        stateLabel: tuyaHumVal,\n        subLabel: tuyaSubDefault,\n        hora: tuyaHora,\n        isOn: tuyaCli.hum !== null && tuyaCli.hum !== undefined,\n        isAlert: false,\n        isSleep: tuyaHumVal === \"WAITING\" || tuyaHumVal === \"STANDBY\" || tuyaHumVal === \"DEEP SLEEP\"\n    },\n    {\n        id: \"rm_temp\",\n        name: \"Rainmaker Temp\",\n        cat: \"sensor\",\n        icon: \"fa-thermometer-three-quarters\",\n        span2: false,\n        stateLabel: rmTemp.info || \"WAITING\",\n        subLabel: rmTemp.sub || \"ESP RainMaker\",\n        hora: rmTemp.hora || \"--:--:--\",\n        isOn: Boolean(rmTemp.info),\n        isAlert: false,\n        isSleep: !rmTemp.info\n    },\n    {\n        id: \"rm_hum\",\n        name: \"Rainmaker Humidity\",\n        cat: \"sensor\",\n        icon: \"fa-tint\",\n        span2: false,\n        stateLabel: rmHum.info || \"WAITING\",\n        subLabel: rmHum.sub || \"ESP RainMaker\",\n        hora: rmHum.hora || \"--:--:--\",\n        isOn: Boolean(rmHum.info),\n        isAlert: false,\n        isSleep: !rmHum.info\n    },\n    {\n        id: \"rm_press\",\n        name: \"Rainmaker Pressure\",\n        cat: \"sensor\",\n        icon: \"fa-compress\",\n        span2: false,\n        stateLabel: rmPress.info || \"WAITING\",\n        subLabel: rmPress.sub || \"Barometric\",\n        hora: rmPress.hora || \"--:--:--\",\n        isOn: Boolean(rmPress.info),\n        isAlert: false,\n        isSleep: !rmPress.info\n    },\n    {\n        id: \"rm_lux\",\n        name: \"Rainmaker Light\",\n        cat: \"sensor\",\n        icon: \"fa-sun-o\",\n        span2: false,\n        stateLabel: rmLux.info || \"WAITING\",\n        subLabel: rmLux.sub || \"Ambient LDR\",\n        hora: rmLux.hora || \"--:--:--\",\n        isOn: Boolean(rmLux.info),\n        isAlert: false,\n        isSleep: !rmLux.info\n    },\n    {\n        id: \"motion_a\",\n        name: \"Motion Sensor A\",\n        cat: \"security\",\n        icon: \"fa-eye\",\n        span2: false,\n        stateLabel: motA.info || \"WAITING\",\n        subLabel: motA.sub || \"No event yet\",\n        hora: motA.hora || \"--:--:--\",\n        isOn: Boolean(motA.isAlert),\n        isAlert: Boolean(motA.isAlert),\n        isSleep: !motA.info || motA.info === \"DEEP SLEEP\" || motA.info === \"WAITING\"\n    },\n    {\n        id: \"motion_b\",\n        name: \"Motion Sensor B\",\n        cat: \"security\",\n        icon: \"fa-eye\",\n        span2: false,\n        stateLabel: motB.info || \"WAITING\",\n        subLabel: motB.sub || \"No event yet\",\n        hora: motB.hora || \"--:--:--\",\n        isOn: Boolean(motB.isAlert),\n        isAlert: Boolean(motB.isAlert),\n        isSleep: !motB.info || motB.info === \"DEEP SLEEP\" || motB.info === \"WAITING\"\n    }\n];\n\nmsg.payload = {\n    tuyaControls: tuyaControls,\n    rainmakerControls: rainmakerControls,\n    telemetry: telemetry,\n    summary: {\n        lightsOn: lightsOn,\n        lightsTotal: 6,\n        tuyaRelaysOn: tuyaRelaysOn,\n        tuyaRelaysTotal: 2,\n        rmOn: rmOn,\n        rmTotal: 8,\n        wattsText: (meter.watts !== null && meter.watts !== undefined) ? Number(meter.watts).toFixed(1) + \" W\" : \"-- W\",\n        motionAlert: motionAlert,\n        updated: hora\n    }\n};\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 280,
+        "wires": [
+            [
+                "ui_tabela_geral"
+            ]
+        ]
+    },
+    {
+        "id": "func_tuya_command",
+        "type": "function",
+        "z": "flow_painel_oficina",
+        "name": "Build Device Command",
+        "func": "if (!msg.payload || typeof msg.payload !== 'object') return null;\n\nif (msg.payload.kind === \"master_lights_off\") {\n    const lights = [\n        \"Lâmpada A\",\n        \"Lâmpada B\",\n        \"Lâmpada C\",\n        \"Lâmpada D\",\n        \"Lâmpada RGB\",\n        \"Led strip IoT\"\n    ];\n    return [lights.map(name => ({\n        topic: \"tuya2mqtt/intro/device/set\",\n        payload: { name: name, data: { \"20\": false } }\n    }))];\n}\n\nif (msg.payload.kind === \"tuya\" && msg.payload.rawName && msg.payload.dp) {\n    let data = {};\n    data[String(msg.payload.dp)] = Boolean(msg.payload.nextOn);\n    return {\n        topic: \"tuya2mqtt/intro/device/set\",\n        payload: {\n            name: msg.payload.rawName,\n            data: data\n        }\n    };\n}\n\nif (msg.payload.kind === \"rainmaker\" && msg.payload.ch) {\n    return {\n        topic: \"home_lab/ch\" + msg.payload.ch + \"/set\",\n        payload: msg.payload.nextOn ? \"ON\" : \"OFF\"\n    };\n}\n\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 920,
+        "y": 380,
+        "wires": [
+            [
+                "mqtt_out_tuya_cmd"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out_tuya_cmd",
+        "type": "mqtt out",
+        "z": "flow_painel_oficina",
+        "name": "MQTT Device Set",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_local",
+        "x": 1160,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "node_weather_display_v2",
+        "type": "ui_template",
+        "z": "a8234693e24ca6d9",
+        "group": "05dcb42f53080b92",
+        "name": "Curitiba Weather Card",
+        "order": 1,
+        "width": 8,
+        "height": 10,
+        "format": "<style>\n    .wx-hero {\n        display: flex;\n        align-items: center;\n        justify-content: space-between;\n        padding: 10px 14px;\n        background: rgba(255,255,255,0.03);\n        border: 1px solid rgba(255,255,255,0.06);\n        border-radius: 10px;\n        margin-bottom: 9px;\n    }\n    .wx-hero-left {\n        display: flex;\n        align-items: center;\n        gap: 10px;\n    }\n    .wx-temp {\n        font-size: 2.8em;\n        font-weight: 700;\n        line-height: 1;\n        color: #fff;\n        font-family: 'Roboto Mono', monospace;\n    }\n    .wx-desc {\n        font-size: 0.92em;\n        color: #c9d1d9;\n        text-transform: capitalize;\n        font-weight: 500;\n    }\n    .wx-feels {\n        font-size: 0.78em;\n        color: #8b949e;\n        margin-top: 3px;\n    }\n    .wx-grid {\n        display: grid;\n        grid-template-columns: repeat(3, 1fr);\n        gap: 8px;\n    }\n    .wx-tile {\n        background: rgba(255,255,255,0.03);\n        border: 1px solid rgba(255,255,255,0.06);\n        border-radius: 8px;\n        padding: 9px 8px;\n        text-align: center;\n    }\n    .wx-tile-lbl {\n        font-size: 0.68em;\n        color: #8b949e;\n        letter-spacing: 0.06em;\n        text-transform: uppercase;\n        margin-bottom: 4px;\n        font-weight: 600;\n    }\n    .wx-tile-val {\n        font-family: 'Roboto Mono', monospace;\n        font-size: 1.08em;\n        font-weight: 700;\n        color: #f0f6fc;\n    }\n    .wx-fc-head {\n        display: flex;\n        justify-content: space-between;\n        align-items: center;\n        margin: 10px 2px 6px 2px;\n        font-size: 0.66em;\n        font-weight: 700;\n        letter-spacing: 0.08em;\n        text-transform: uppercase;\n        color: #7d8590;\n    }\n    .wx-fc-grid {\n        display: grid;\n        grid-template-columns: repeat(4, minmax(0, 1fr));\n        gap: 8px;\n    }\n    .wx-fc-day {\n        background: rgba(255,255,255,0.025);\n        border: 1px solid rgba(255,255,255,0.06);\n        border-radius: 8px;\n        padding: 7px 5px;\n        text-align: center;\n        display: flex;\n        flex-direction: column;\n        align-items: center;\n        gap: 2px;\n    }\n    .wx-fc-dow {\n        font-size: 0.68em;\n        font-weight: 700;\n        letter-spacing: 0.06em;\n        text-transform: uppercase;\n        color: #9aa5b4;\n    }\n    .wx-fc-temps {\n        font-family: 'Roboto Mono', monospace;\n        font-size: 0.88em;\n        font-weight: 700;\n        line-height: 1.2;\n    }\n    .wx-fc-pop {\n        font-family: 'Roboto Mono', monospace;\n        font-size: 0.68em;\n        line-height: 1.1;\n        margin-top: 1px;\n    }\n</style>\n\n<div class=\"w-card\">\n    <div>\n        <div class=\"w-card-header\">\n            <div class=\"w-title\"><i class=\"fa fa-map-marker\" style=\"color: #ff5252;\"></i> {{msg.payload.city || 'Curitiba'}}, BR</div>\n            <div class=\"w-header-right\">\n                <span class=\"w-badge info\">LIVE WEATHER</span>\n                <span class=\"w-ip\">{{msg.payload.updated || '--:--'}}</span>\n            </div>\n        </div>\n\n        <div class=\"wx-hero\">\n            <div class=\"wx-hero-left\">\n                <img src=\"https://openweathermap.org/img/wn/{{msg.payload.icon || '01d'}}@2x.png\" style=\"width: 62px; height: 62px; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4));\">\n                <div>\n                    <div class=\"wx-desc\">{{msg.payload.desc || 'Loading...'}}</div>\n                    <div class=\"wx-feels\">\n                        Feels like <strong style=\"color:#fff;\">{{msg.payload.feels_like || 0}}°C</strong>\n                        · Clouds {{msg.payload.clouds || 0}}%\n                        <span ng-if=\"msg.payload.today_pop !== null && msg.payload.today_pop !== undefined\">\n                            · <span style=\"color:{{msg.payload.today_pop >= 40 ? '#4fc3f7' : '#8b949e'}};\">Rain {{msg.payload.today_pop}}%</span>\n                        </span>\n                    </div>\n                </div>\n            </div>\n            <div class=\"wx-temp\">{{msg.payload.temp || 0}}°</div>\n        </div>\n\n        <div class=\"wx-grid\">\n            <div class=\"wx-tile\">\n                <div class=\"wx-tile-lbl\" style=\"color:#00bcd4;\"><i class=\"fa fa-tint\"></i> Humidity</div>\n                <div class=\"wx-tile-val\">{{msg.payload.humidity || 0}}%</div>\n            </div>\n            <div class=\"wx-tile\">\n                <div class=\"wx-tile-lbl\" style=\"color:#00e676;\"><i class=\"fa fa-leaf\"></i> Wind</div>\n                <div class=\"wx-tile-val\">{{msg.payload.wind || '0.0'}} <span style=\"font-size:0.65em; color:#8b949e;\">km/h</span></div>\n            </div>\n            <div class=\"wx-tile\">\n                <div class=\"wx-tile-lbl\" style=\"color:#ffca28;\"><i class=\"fa fa-tachometer\"></i> Pressure</div>\n                <div class=\"wx-tile-val\">{{msg.payload.pressure || 0}} <span style=\"font-size:0.65em; color:#8b949e;\">hPa</span></div>\n            </div>\n            <div class=\"wx-tile\">\n                <div class=\"wx-tile-lbl\" style=\"color:#90caf9;\"><i class=\"fa fa-thermometer-half\"></i> Min / Max</div>\n                <div class=\"wx-tile-val\">\n                    <span style=\"color:#42a5f5;\">{{msg.payload.temp_min || 0}}°</span> /\n                    <span style=\"color:#ff5252;\">{{msg.payload.temp_max || 0}}°</span>\n                </div>\n            </div>\n            <div class=\"wx-tile\">\n                <div class=\"wx-tile-lbl\" style=\"color:#ffb74d;\"><i class=\"fa fa-sun-o\"></i> Sunrise</div>\n                <div class=\"wx-tile-val\">{{msg.payload.sunrise || '--:--'}}</div>\n            </div>\n            <div class=\"wx-tile\">\n                <div class=\"wx-tile-lbl\" style=\"color:#ce93d8;\"><i class=\"fa fa-moon-o\"></i> Sunset</div>\n                <div class=\"wx-tile-val\">{{msg.payload.sunset || '--:--'}}</div>\n            </div>\n        </div>\n\n        <div ng-if=\"msg.payload.forecast && msg.payload.forecast.length\">\n            <div class=\"wx-fc-head\">\n                <span><i class=\"fa fa-calendar\" style=\"margin-right:4px;\"></i>4-Day Forecast</span>\n                <span>Min / Max · Rain</span>\n            </div>\n            <div class=\"wx-fc-grid\">\n                <div class=\"wx-fc-day\" ng-repeat=\"d in msg.payload.forecast track by $index\">\n                    <div class=\"wx-fc-dow\">{{d.day}}</div>\n                    <img ng-src=\"https://openweathermap.org/img/wn/{{d.icon}}@2x.png\" style=\"width: 34px; height: 34px; margin: -2px 0;\">\n                    <div class=\"wx-fc-temps\">\n                        <span style=\"color:#42a5f5;\">{{d.min}}°</span><span style=\"color:#484f58;\">/</span><span style=\"color:#f0f6fc;\">{{d.max}}°</span>\n                    </div>\n                    <div class=\"wx-fc-pop\" style=\"color: {{d.pop >= 40 ? '#4fc3f7' : '#6e7681'}};\">\n                        <i class=\"fa fa-tint\" style=\"font-size:0.85em;\"></i> {{d.pop}}%\n                    </div>\n                </div>\n            </div>\n        </div>\n    </div>\n\n    <div class=\"w-footer\">\n        OPENWEATHERMAP TELEMETRY · -25.45°S, -49.24°W\n    </div>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 850,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "4129861fffd045d6",
+        "type": "http in",
+        "z": "a8234693e24ca6d9",
+        "name": "Manifest GET",
+        "url": "/manifest.json",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 150,
+        "y": 800,
+        "wires": [
+            [
+                "d18488db85814da7"
+            ]
+        ]
+    },
+    {
+        "id": "d18488db85814da7",
+        "type": "template",
+        "z": "a8234693e24ca6d9",
+        "name": "Manifest JSON",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "json",
+        "syntax": "mustache",
+        "template": "{\n    \"name\": \"Wartronick Lab\",\n    \"short_name\": \"Lab Dash\",\n    \"start_url\": \"/ui\",\n    \"display\": \"standalone\",\n    \"background_color\": \"#12141d\",\n    \"theme_color\": \"#12141d\",\n    \"icons\": [\n        {\n            \"src\": \"https://nodered.org/about/resources/media/node-red-icon.png\",\n            \"sizes\": \"192x192\",\n            \"type\": \"image/png\"\n        },\n        {\n            \"src\": \"https://nodered.org/about/resources/media/node-red-icon.png\",\n            \"sizes\": \"512x512\",\n            \"type\": \"image/png\"\n        }\n    ]\n}",
+        "output": "str",
+        "x": 350,
+        "y": 800,
+        "wires": [
+            [
+                "427140e05fc24af1"
+            ]
+        ]
+    },
+    {
+        "id": "427140e05fc24af1",
+        "type": "http response",
+        "z": "a8234693e24ca6d9",
+        "name": "Response",
+        "statusCode": "200",
+        "headers": {
+            "content-type": "application/json"
+        },
+        "x": 550,
+        "y": 800,
+        "wires": []
+    },
+    {
+        "id": "weather_api_request_v2",
+        "type": "inject",
+        "z": "a8234693e24ca6d9",
+        "name": "Weather Poll (5m)",
+        "props": [],
+        "repeat": "300",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "2",
+        "topic": "",
+        "x": 220,
+        "y": 140,
+        "wires": [
+            [
+                "weather_http_v2"
+            ]
+        ]
+    },
+    {
+        "id": "weather_http_v2",
+        "type": "http request",
+        "z": "a8234693e24ca6d9",
+        "name": "Fetch OpenWeatherMap",
+        "method": "GET",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "https://api.openweathermap.org/data/2.5/weather?lat=<LAT>&lon=<LON>&appid=<OWM_API_KEY>&units=metric&lang=en",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 430,
+        "y": 140,
+        "wires": [
+            [
+                "weather_parse_pro"
+            ]
+        ]
+    },
+    {
+        "id": "weather_parse_pro",
+        "type": "function",
+        "z": "a8234693e24ca6d9",
+        "name": "Format Weather Data",
+        "func": "var weather = msg.payload;\n\nfunction formatTime(unixTimestamp) {\n    if (!unixTimestamp) return \"--:--\";\n    var date = new Date(unixTimestamp * 1000);\n    return date.toLocaleTimeString('pt-BR', {timeZone: 'America/Sao_Paulo', hour: '2-digit', minute:'2-digit', hour12: false});\n}\n\ntry {\n    var updated = new Date().toLocaleTimeString('pt-BR', {timeZone: 'America/Sao_Paulo', hour: '2-digit', minute:'2-digit', hour12: false});\n    var forecast = global.get(\"weatherForecast\") || [];\n    var todayPop = global.get(\"weatherTodayPop\");\n    if (todayPop === undefined) todayPop = null;\n\n    msg.payload = {\n        city: \"Curitiba\",\n        desc: weather.weather?.[0]?.description || \"N/A\",\n        icon: weather.weather?.[0]?.icon || \"01d\",\n        temp: weather.main?.temp !== undefined ? Math.round(weather.main.temp) : 0,\n        feels_like: weather.main?.feels_like !== undefined ? Math.round(weather.main.feels_like) : 0,\n        temp_min: weather.main?.temp_min !== undefined ? Math.round(weather.main.temp_min) : 0,\n        temp_max: weather.main?.temp_max !== undefined ? Math.round(weather.main.temp_max) : 0,\n        humidity: weather.main?.humidity ?? 0,\n        pressure: weather.main?.pressure ?? 0,\n        wind: weather.wind?.speed ? (weather.wind.speed * 3.6).toFixed(1) : \"0.0\",\n        sunrise: formatTime(weather.sys?.sunrise),\n        sunset: formatTime(weather.sys?.sunset),\n        clouds: weather.clouds?.all ?? 0,\n        today_pop: todayPop,\n        forecast: forecast,\n        updated: updated\n    };\n    global.set(\"weatherStats\", msg.payload);\n    return msg;\n} catch (e) {\n    node.error(\"Weather API parse error: \" + e.message);\n    return null;\n}",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 140,
+        "wires": [
+            [
+                "node_weather_display_v2"
+            ]
+        ]
+    },
+    {
+        "id": "weather_forecast_inject",
+        "type": "inject",
+        "z": "a8234693e24ca6d9",
+        "name": "Forecast Poll (30m)",
+        "props": [],
+        "repeat": "1800",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "x": 220,
+        "y": 210,
+        "wires": [
+            [
+                "weather_forecast_http"
+            ]
+        ]
+    },
+    {
+        "id": "weather_forecast_http",
+        "type": "http request",
+        "z": "a8234693e24ca6d9",
+        "name": "Fetch OWM Forecast",
+        "method": "GET",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "https://api.openweathermap.org/data/2.5/forecast?lat=<LAT>&lon=<LON>&appid=<OWM_API_KEY>&units=metric&lang=en",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 430,
+        "y": 210,
+        "wires": [
+            [
+                "weather_forecast_parse"
+            ]
+        ]
+    },
+    {
+        "id": "weather_forecast_parse",
+        "type": "function",
+        "z": "a8234693e24ca6d9",
+        "name": "Format 4-Day Forecast",
+        "func": "try {\n    var list = msg.payload && msg.payload.list;\n    if (!Array.isArray(list) || !list.length) {\n        node.warn(\"Empty OWM forecast payload\");\n        return null;\n    }\n\n    var tz = 'America/Sao_Paulo';\n    var fmtDate = new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' });\n    var fmtHour = new Intl.DateTimeFormat('en-GB', { timeZone: tz, hour: '2-digit', hour12: false });\n    var fmtDow = new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short' });\n\n    var todayKey = fmtDate.format(new Date());\n    var byDay = {};\n    var todayPopMax = null;\n\n    for (var i = 0; i < list.length; i++) {\n        var item = list[i];\n        var d = new Date(item.dt * 1000);\n        var key = fmtDate.format(d);\n        var hr = parseInt(fmtHour.format(d), 10);\n        if (hr === 24) hr = 0;\n        var pop = typeof item.pop === 'number' ? item.pop : 0;\n\n        if (key === todayKey) {\n            if (todayPopMax === null || pop > todayPopMax) todayPopMax = pop;\n            continue;\n        }\n        if (key < todayKey) continue;\n\n        if (!byDay[key]) byDay[key] = [];\n        byDay[key].push({\n            dt: item.dt,\n            hr: hr,\n            tmin: item.main && item.main.temp_min !== undefined ? item.main.temp_min : item.main.temp,\n            tmax: item.main && item.main.temp_max !== undefined ? item.main.temp_max : item.main.temp,\n            pop: pop,\n            icon: (item.weather && item.weather[0] && item.weather[0].icon) ? item.weather[0].icon : '01d',\n            dow: fmtDow.format(d)\n        });\n    }\n\n    if (todayPopMax === null && list[0] && typeof list[0].pop === 'number') {\n        todayPopMax = list[0].pop;\n    }\n    var todayPopPct = todayPopMax !== null ? Math.round(todayPopMax * 100) : null;\n\n    var keys = Object.keys(byDay).sort().slice(0, 4);\n    var forecast = keys.map(function(k) {\n        var items = byDay[k];\n        var minT = Infinity;\n        var maxT = -Infinity;\n        var maxPop = 0;\n        var best = items[0];\n        var bestDist = Math.abs(best.hr - 12);\n\n        for (var j = 0; j < items.length; j++) {\n            var it = items[j];\n            if (it.tmin < minT) minT = it.tmin;\n            if (it.tmax > maxT) maxT = it.tmax;\n            if (it.pop > maxPop) maxPop = it.pop;\n            var dist = Math.abs(it.hr - 12);\n            if (dist < bestDist) {\n                bestDist = dist;\n                best = it;\n            }\n        }\n        return {\n            day: best.dow,\n            icon: String(best.icon).replace(/n$/, 'd'),\n            min: Math.round(minT),\n            max: Math.round(maxT),\n            pop: Math.round(maxPop * 100)\n        };\n    });\n\n    global.set(\"weatherForecast\", forecast);\n    global.set(\"weatherTodayPop\", todayPopPct);\n\n    var cur = global.get(\"weatherStats\");\n    if (!cur) return null;\n\n    var out = Object.assign({}, cur, {\n        forecast: forecast,\n        today_pop: todayPopPct\n    });\n    global.set(\"weatherStats\", out);\n    return { payload: out };\n} catch (e) {\n    node.warn(\"Forecast parse error: \" + e.message);\n    return null;\n}",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 210,
+        "wires": [
+            [
+                "node_weather_display_v2"
+            ]
+        ]
+    },
+    {
+        "id": "1a44164abb4a6fbc",
+        "type": "inject",
+        "z": "d4d5614b14c96f2e",
+        "name": "5s Polling",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "0.5",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 100,
+        "wires": [
+            [
+                "e3217b83351c3a61"
+            ]
+        ]
+    },
+    {
+        "id": "e3217b83351c3a61",
+        "type": "function",
+        "z": "d4d5614b14c96f2e",
+        "name": "Config Ender-3 A",
+        "func": "// --- CONFIGURAÇÃO DA ENDER A ---\nvar apiKey = \"<OCTOPRINT_A_API_KEY>\"; \nvar ip = \"<ENDER_A_TAILSCALE_IP>\";\nmsg.requestTimeout = 4000; \n// -------------------------------\n\n// SALVANDO A CHAVE PARA NÃO PERDER DEPOIS\nmsg.api_key = apiKey;\nmsg.printer_ip = ip;\n\nmsg.headers = {\n    \"X-Api-Key\": apiKey\n};\n\nmsg.url = \"http://\" + ip + \"/api/job\";\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 100,
+        "wires": [
+            [
+                "e573a9038c733074"
+            ]
+        ]
+    },
+    {
+        "id": "e573a9038c733074",
+        "type": "http request",
+        "z": "d4d5614b14c96f2e",
+        "name": "GET /api/job",
+        "method": "GET",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 550,
+        "y": 100,
+        "wires": [
+            [
+                "3a80159b10df2bed"
+            ]
+        ]
+    },
+    {
+        "id": "3a80159b10df2bed",
+        "type": "function",
+        "z": "d4d5614b14c96f2e",
+        "name": "Save Job & Get Printer",
+        "func": "if (msg.statusCode !== 200 || !msg.payload || typeof msg.payload !== 'object') {\n    flow.set('temp_job_ender_a', null);\n    return null;\n}\nmsg.requestTimeout = 4000;\nflow.set('temp_job_ender_a', msg.payload);\n\nvar ip = msg.printer_ip;\nmsg.url = \"http://\" + ip + \"/api/printer\";\n\n\nmsg.headers = {\n    \"X-Api-Key\": msg.api_key\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 160,
+        "wires": [
+            [
+                "e1f5c8bc862eb9c6"
+            ]
+        ]
+    },
+    {
+        "id": "e1f5c8bc862eb9c6",
+        "type": "http request",
+        "z": "d4d5614b14c96f2e",
+        "name": "GET /api/printer",
+        "method": "GET",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 560,
+        "y": 160,
+        "wires": [
+            [
+                "7b254eb1c802c594"
+            ]
+        ]
+    },
+    {
+        "id": "08d4895aa3cfd8e3",
+        "type": "inject",
+        "z": "d4d5614b14c96f2e",
+        "name": "5s Polling",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "0.8",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 300,
+        "wires": [
+            [
+                "b535e37e7a8e9b57"
+            ]
+        ]
+    },
+    {
+        "id": "b535e37e7a8e9b57",
+        "type": "function",
+        "z": "d4d5614b14c96f2e",
+        "name": "Config Ender-3 B",
+        "func": "// --- CONFIGURAÇÃO DA ENDER B ---\nvar apiKey = \"<OCTOPRINT_B_API_KEY>\"; \nvar ip = \"<ENDER_B_TAILSCALE_IP>\";\nmsg.requestTimeout = 4000; \n// -------------------------------\n\n// SALVANDO A CHAVE\nmsg.api_key = apiKey;\nmsg.printer_ip = ip;\n\nmsg.headers = {\n    \"X-Api-Key\": apiKey\n};\n\nmsg.url = \"http://\" + ip + \"/api/job\";\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 300,
+        "wires": [
+            [
+                "3432c683b9a9116b"
+            ]
+        ]
+    },
+    {
+        "id": "3432c683b9a9116b",
+        "type": "http request",
+        "z": "d4d5614b14c96f2e",
+        "name": "GET /api/job",
+        "method": "GET",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 550,
+        "y": 300,
+        "wires": [
+            [
+                "6b4b465c29b15beb"
+            ]
+        ]
+    },
+    {
+        "id": "6b4b465c29b15beb",
+        "type": "function",
+        "z": "d4d5614b14c96f2e",
+        "name": "Save Job & Get Printer",
+        "func": "if (msg.statusCode !== 200 || !msg.payload || typeof msg.payload !== 'object') {\n    flow.set('temp_job_ender_b', null);\n    return null;\n}\nmsg.requestTimeout = 4000;\nflow.set('temp_job_ender_b', msg.payload);\n\nvar ip = msg.printer_ip;\nmsg.url = \"http://\" + ip + \"/api/printer\";\n\n\nmsg.headers = {\n    \"X-Api-Key\": msg.api_key\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 360,
+        "wires": [
+            [
+                "f0cd7c94c7b37b42"
+            ]
+        ]
+    },
+    {
+        "id": "f0cd7c94c7b37b42",
+        "type": "http request",
+        "z": "d4d5614b14c96f2e",
+        "name": "GET /api/printer",
+        "method": "GET",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 560,
+        "y": 360,
+        "wires": [
+            [
+                "edf79c234ec360c6"
+            ]
+        ]
+    },
+    {
+        "id": "7b254eb1c802c594",
+        "type": "function",
+        "z": "d4d5614b14c96f2e",
+        "name": "Format Ender A Data",
+        "func": "if (msg.error) {\n    flow.set('temp_job_ender_a', null);\n    msg.payload = {\n        state: \"Offline\",\n        progress: 0,\n        timeLeft: \"--:--\",\n        filename: \"\",\n        tool0_actual: 0,\n        tool0_target: 0,\n        bed_actual: 0,\n        bed_target: 0\n    };\n    return msg;\n}\n\nvar job = flow.get('temp_job_ender_a');\nvar printer = msg.payload;\n\nif (typeof printer === 'string') { try { printer = JSON.parse(printer); } catch(e){} }\nif (typeof job === 'string') { try { job = JSON.parse(job); } catch(e){} }\n\nvar data = {\n    state: (job && job.state) ? job.state : \"Offline\",\n    progress: 0,\n    timeLeft: \"--:--\",\n    filename: \"\",\n    tool0_actual: 0,\n    tool0_target: 0,\n    bed_actual: 0,\n    bed_target: 0\n};\n\nif (job && job.progress) {\n    data.progress = (job.progress && job.progress.completion) ? Math.floor(job.progress.completion) : 0;\n    if (job.progress.printTimeLeft) {\n        var sec = job.progress.printTimeLeft;\n        var h = Math.floor(sec / 3600);\n        var m = Math.floor((sec % 3600) / 60);\n        data.timeLeft = h + \"h \" + m + \"m\";\n    } else {\n         data.timeLeft = \"Calculating...\";\n    }\n    if (job.job && job.job.file) {\n        data.filename = job.job.file.name;\n    }\n}\n\nif (printer && printer.temperature) {\n    if (printer.temperature.tool0) {\n        data.tool0_actual = printer.temperature.tool0.actual;\n        data.tool0_target = printer.temperature.tool0.target;\n    }\n    if (printer.temperature.bed) {\n        data.bed_actual = printer.temperature.bed.actual;\n        data.bed_target = printer.temperature.bed.target;\n    }\n}\n\nmsg.payload = data;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 780,
+        "y": 160,
+        "wires": [
+            [
+                "02fedd97ad707f22"
+            ]
+        ]
+    },
+    {
+        "id": "edf79c234ec360c6",
+        "type": "function",
+        "z": "d4d5614b14c96f2e",
+        "name": "Format Ender B Data",
+        "func": "if (msg.error) {\n    flow.set('temp_job_ender_b', null);\n    msg.payload = {\n        state: \"Offline\",\n        progress: 0,\n        timeLeft: \"--:--\",\n        filename: \"\",\n        tool0_actual: 0,\n        tool0_target: 0,\n        bed_actual: 0,\n        bed_target: 0\n    };\n    return msg;\n}\n\nvar job = flow.get('temp_job_ender_b');\nvar printer = msg.payload;\n\nif (typeof printer === 'string') { try { printer = JSON.parse(printer); } catch(e){} }\nif (typeof job === 'string') { try { job = JSON.parse(job); } catch(e){} }\n\nvar data = {\n    state: (job && job.state) ? job.state : \"Offline\",\n    progress: 0,\n    timeLeft: \"--:--\",\n    filename: \"\",\n    tool0_actual: 0,\n    tool0_target: 0,\n    bed_actual: 0,\n    bed_target: 0\n};\n\nif (job && job.progress) {\n    data.progress = (job.progress && job.progress.completion) ? Math.floor(job.progress.completion) : 0;\n    if (job.progress.printTimeLeft) {\n        var sec = job.progress.printTimeLeft;\n        var h = Math.floor(sec / 3600);\n        var m = Math.floor((sec % 3600) / 60);\n        data.timeLeft = h + \"h \" + m + \"m\";\n    } else {\n         data.timeLeft = \"Calculating...\";\n    }\n    if (job.job && job.job.file) {\n        data.filename = job.job.file.name;\n    }\n}\n\nif (printer && printer.temperature) {\n    if (printer.temperature.tool0) {\n        data.tool0_actual = printer.temperature.tool0.actual;\n        data.tool0_target = printer.temperature.tool0.target;\n    }\n    if (printer.temperature.bed) {\n        data.bed_actual = printer.temperature.bed.actual;\n        data.bed_target = printer.temperature.bed.target;\n    }\n}\n\nmsg.payload = data;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 780,
+        "y": 360,
+        "wires": [
+            [
+                "87b7c9b0086d1329"
+            ]
+        ]
+    },
+    {
+        "id": "87b7c9b0086d1329",
+        "type": "ui_template",
+        "z": "d4d5614b14c96f2e",
+        "group": "f08de56a0e10bc53",
+        "name": "Ender-3 B Card",
+        "order": 1,
+        "width": 8,
+        "height": 10,
+        "format": "<style>\n    .pr-cam-box {\n        position: relative;\n        width: 100%;\n        height: 220px;\n        border-radius: 9px;\n        overflow: hidden;\n        border: 1px solid #262e42;\n        background: #0a0c12;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        margin-bottom: 12px;\n    }\n    .pr-cam-fallback {\n        position: absolute;\n        color: #586375;\n        font-size: 0.8em;\n        font-family: 'Roboto Mono', monospace;\n        display: flex;\n        flex-direction: column;\n        align-items: center;\n        gap: 6px;\n        z-index: 1;\n    }\n    .pr-cam-box img {\n        position: relative;\n        z-index: 2;\n        width: 100%;\n        height: 100%;\n        object-fit: cover;\n        display: block;\n    }\n    .pr-temp-grid {\n        display: grid;\n        grid-template-columns: 1fr 1fr;\n        gap: 10px;\n    }\n    .pr-temp-card {\n        background: rgba(255,255,255,0.03);\n        border: 1px solid rgba(255,255,255,0.06);\n        border-radius: 9px;\n        padding: 10px;\n        text-align: center;\n    }\n</style>\n\n<div class=\"w-card\">\n    <div>\n        <div class=\"w-card-header\" style=\"margin-bottom: 8px; padding-bottom: 8px;\">\n            <div class=\"w-title\"><i class=\"fa fa-cube\" style=\"color: #00e676;\"></i> Ender-3 B</div>\n            <div class=\"w-header-right\">\n                <span class=\"w-ip\"><ENDER_B_TAILSCALE_IP></span>\n                <span class=\"w-badge\"\n                      ng-class=\"msg.payload.state == 'Printing' ? 'print' : (msg.payload.state == 'Operational' ? 'on' : (msg.payload.state == 'Paused' ? 'warn' : 'muted'))\">\n                    <span class=\"w-dot\"></span> {{msg.payload.state || 'Offline'}}\n                </span>\n            </div>\n        </div>\n\n        <div style=\"height: 20px; margin-bottom: 8px; font-size: 0.82em; color: #8b949e; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;\">\n            <i class=\"fa fa-file-code-o\" style=\"color: #00e676;\"></i>\n            {{msg.payload.filename ? msg.payload.filename : 'No active G-code file'}}\n        </div>\n\n        <div class=\"pr-cam-box\">\n            <div class=\"pr-cam-fallback\">\n                <i class=\"fa fa-video-camera\" style=\"font-size: 1.5em;\"></i>\n                <span>CAM STREAM UNAVAILABLE</span>\n            </div>\n            <img id=\"cam_ender_b\"\n                 src=\"http://<ENDER_B_TAILSCALE_IP>/webcam/?action=snapshot\"\n                 onload=\"this.style.display='block';\"\n                 onerror=\"this.style.display='none';\">\n        </div>\n\n        <div>\n            <div class=\"w-metric-row\" style=\"margin-bottom: 4px;\">\n                <span class=\"w-metric-label\"><i class=\"fa fa-tasks\" style=\"color: #00bcd4;\"></i> Job Progress</span>\n                <span class=\"w-metric-val\">\n                    {{msg.payload.progress || 0}}%\n                    <span style=\"color: #8b949e; font-size: 0.85em; font-weight: 400;\">· ETA {{msg.payload.state == 'Printing' ? (msg.payload.timeLeft || '--:--') : '---'}}</span>\n                </span>\n            </div>\n            <div class=\"w-bar-bg\" style=\"height: 10px; margin-bottom: 12px;\">\n                <div class=\"w-bar-fill\" ng-style=\"{'width': (msg.payload.progress || 0) + '%', 'background': 'linear-gradient(90deg, #ab47bc, #7e57c2)'}\"></div>\n            </div>\n        </div>\n\n        <div class=\"pr-temp-grid\">\n            <div class=\"pr-temp-card\">\n                <div style=\"font-size: 0.72em; color: #ff5252; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 3px;\">\n                    <i class=\"fa fa-fire\"></i> NOZZLE\n                </div>\n                <div class=\"tech-font\" style=\"font-size: 1.25em; font-weight: 700; color: #fff;\">{{msg.payload.tool0_actual || 0}}°C</div>\n                <div style=\"font-size: 0.74em; color: #8b949e;\">Target: {{msg.payload.tool0_target || 0}}°C</div>\n            </div>\n            <div class=\"pr-temp-card\">\n                <div style=\"font-size: 0.72em; color: #ffca28; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 3px;\">\n                    <i class=\"fa fa-hdd-o\"></i> HEATED BED\n                </div>\n                <div class=\"tech-font\" style=\"font-size: 1.25em; font-weight: 700; color: #fff;\">{{msg.payload.bed_actual || 0}}°C</div>\n                <div style=\"font-size: 0.74em; color: #8b949e;\">Target: {{msg.payload.bed_target || 0}}°C</div>\n            </div>\n        </div>\n    </div>\n</div>\n\n<script>\n(function(scope) {\n    var interval = setInterval(function() {\n        var img = document.getElementById('cam_ender_b');\n        if (img && (img.style.display !== 'none' || (scope.msg && scope.msg.payload && scope.msg.payload.state && scope.msg.payload.state !== 'Offline'))) {\n            img.src = \"http://<ENDER_B_TAILSCALE_IP>/webcam/?action=snapshot&t=\" + new Date().getTime();\n        }\n    }, 5000);\n    scope.$on('$destroy', function() { clearInterval(interval); });\n})(scope);\n</script>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1020,
+        "y": 360,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "02fedd97ad707f22",
+        "type": "ui_template",
+        "z": "d4d5614b14c96f2e",
+        "group": "b924ab41f8272eb1",
+        "name": "Ender-3 A Card",
+        "order": 1,
+        "width": 8,
+        "height": 10,
+        "format": "<style>\n    .pr-cam-box {\n        position: relative;\n        width: 100%;\n        height: 220px;\n        border-radius: 9px;\n        overflow: hidden;\n        border: 1px solid #262e42;\n        background: #0a0c12;\n        display: flex;\n        align-items: center;\n        justify-content: center;\n        margin-bottom: 12px;\n    }\n    .pr-cam-fallback {\n        position: absolute;\n        color: #586375;\n        font-size: 0.8em;\n        font-family: 'Roboto Mono', monospace;\n        display: flex;\n        flex-direction: column;\n        align-items: center;\n        gap: 6px;\n        z-index: 1;\n    }\n    .pr-cam-box img {\n        position: relative;\n        z-index: 2;\n        width: 100%;\n        height: 100%;\n        object-fit: cover;\n        display: block;\n    }\n    .pr-temp-grid {\n        display: grid;\n        grid-template-columns: 1fr 1fr;\n        gap: 10px;\n    }\n    .pr-temp-card {\n        background: rgba(255,255,255,0.03);\n        border: 1px solid rgba(255,255,255,0.06);\n        border-radius: 9px;\n        padding: 10px;\n        text-align: center;\n    }\n</style>\n\n<div class=\"w-card\">\n    <div>\n        <div class=\"w-card-header\" style=\"margin-bottom: 8px; padding-bottom: 8px;\">\n            <div class=\"w-title\"><i class=\"fa fa-cube\" style=\"color: #ffac00;\"></i> Ender-3 A</div>\n            <div class=\"w-header-right\">\n                <span class=\"w-ip\"><ENDER_A_TAILSCALE_IP></span>\n                <span class=\"w-badge\"\n                      ng-class=\"msg.payload.state == 'Printing' ? 'print' : (msg.payload.state == 'Operational' ? 'on' : (msg.payload.state == 'Paused' ? 'warn' : 'muted'))\">\n                    <span class=\"w-dot\"></span> {{msg.payload.state || 'Offline'}}\n                </span>\n            </div>\n        </div>\n\n        <div style=\"height: 20px; margin-bottom: 8px; font-size: 0.82em; color: #8b949e; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;\">\n            <i class=\"fa fa-file-code-o\" style=\"color: #ffac00;\"></i>\n            {{msg.payload.filename ? msg.payload.filename : 'No active G-code file'}}\n        </div>\n\n        <div class=\"pr-cam-box\">\n            <div class=\"pr-cam-fallback\">\n                <i class=\"fa fa-video-camera\" style=\"font-size: 1.5em;\"></i>\n                <span>CAM STREAM UNAVAILABLE</span>\n            </div>\n            <img id=\"cam_ender_a\"\n                 src=\"http://<ENDER_A_TAILSCALE_IP>/webcam/?action=snapshot\"\n                 onload=\"this.style.display='block';\"\n                 onerror=\"this.style.display='none';\">\n        </div>\n\n        <div>\n            <div class=\"w-metric-row\" style=\"margin-bottom: 4px;\">\n                <span class=\"w-metric-label\"><i class=\"fa fa-tasks\" style=\"color: #00bcd4;\"></i> Job Progress</span>\n                <span class=\"w-metric-val\">\n                    {{msg.payload.progress || 0}}%\n                    <span style=\"color: #8b949e; font-size: 0.85em; font-weight: 400;\">· ETA {{msg.payload.state == 'Printing' ? (msg.payload.timeLeft || '--:--') : '---'}}</span>\n                </span>\n            </div>\n            <div class=\"w-bar-bg\" style=\"height: 10px; margin-bottom: 12px;\">\n                <div class=\"w-bar-fill\" ng-style=\"{'width': (msg.payload.progress || 0) + '%', 'background': 'linear-gradient(90deg, #00bcd4, #2196f3)'}\"></div>\n            </div>\n        </div>\n\n        <div class=\"pr-temp-grid\">\n            <div class=\"pr-temp-card\">\n                <div style=\"font-size: 0.72em; color: #ff5252; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 3px;\">\n                    <i class=\"fa fa-fire\"></i> NOZZLE\n                </div>\n                <div class=\"tech-font\" style=\"font-size: 1.25em; font-weight: 700; color: #fff;\">{{msg.payload.tool0_actual || 0}}°C</div>\n                <div style=\"font-size: 0.74em; color: #8b949e;\">Target: {{msg.payload.tool0_target || 0}}°C</div>\n            </div>\n            <div class=\"pr-temp-card\">\n                <div style=\"font-size: 0.72em; color: #ffca28; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 3px;\">\n                    <i class=\"fa fa-hdd-o\"></i> HEATED BED\n                </div>\n                <div class=\"tech-font\" style=\"font-size: 1.25em; font-weight: 700; color: #fff;\">{{msg.payload.bed_actual || 0}}°C</div>\n                <div style=\"font-size: 0.74em; color: #8b949e;\">Target: {{msg.payload.bed_target || 0}}°C</div>\n            </div>\n        </div>\n    </div>\n</div>\n\n<script>\n(function(scope) {\n    var interval = setInterval(function() {\n        var img = document.getElementById('cam_ender_a');\n        if (img && (img.style.display !== 'none' || (scope.msg && scope.msg.payload && scope.msg.payload.state && scope.msg.payload.state !== 'Offline'))) {\n            img.src = \"http://<ENDER_A_TAILSCALE_IP>/webcam/?action=snapshot&t=\" + new Date().getTime();\n        }\n    }, 5000);\n    scope.$on('$destroy', function() { clearInterval(interval); });\n})(scope);\n</script>\n",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1020,
+        "y": 160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "catch_ender_a_http",
+        "type": "catch",
+        "z": "d4d5614b14c96f2e",
+        "name": "Catch Ender A HTTP",
+        "scope": [
+            "e573a9038c733074",
+            "e1f5c8bc862eb9c6"
+        ],
+        "uncaught": false,
+        "x": 560,
+        "y": 220,
+        "wires": [
+            [
+                "7b254eb1c802c594"
+            ]
+        ]
+    },
+    {
+        "id": "catch_ender_b_http",
+        "type": "catch",
+        "z": "d4d5614b14c96f2e",
+        "name": "Catch Ender B HTTP",
+        "scope": [
+            "3432c683b9a9116b",
+            "f0cd7c94c7b37b42"
+        ],
+        "uncaught": false,
+        "x": 560,
+        "y": 420,
+        "wires": [
+            [
+                "edf79c234ec360c6"
+            ]
+        ]
+    },
+    {
+        "id": "85b3687fed8eef07",
+        "type": "ui_template",
+        "z": "3a12b8b8ca90a507",
+        "group": "0bc6bb73f1661284",
+        "name": "Watch-Dog 3",
+        "order": 1,
+        "width": 8,
+        "height": 8,
+        "format": "<style>\n.ptz-slim-bar {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 6px;\n    margin-top: 6px;\n    height: 28px;\n    flex-shrink: 0;\n}\n.ptz-slim-btn {\n    background: #1a2130;\n    color: #00bcd4;\n    border: 1px solid #2b354b;\n    border-radius: 6px;\n    width: 44px;\n    height: 28px;\n    font-size: 12px;\n    cursor: pointer;\n    transition: 0.15s;\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    padding: 0;\n}\n.ptz-slim-btn:hover {\n    background: #243045;\n    border-color: #00bcd4;\n    color: #e0f7fa;\n}\n.ptz-slim-btn:active {\n    background: #00bcd4;\n    color: #0d1017;\n}\n.ptz-slim-btn.stop {\n    color: #ff5252;\n    border-color: #462630;\n    width: 34px;\n}\n.ptz-slim-btn.stop:hover {\n    background: #3b1c24;\n    border-color: #ff5252;\n    color: #ff8a80;\n}\n</style>\n<div class=\"w-card\" style=\"padding: 10px 12px;\">\n    <div class=\"w-card-header\" style=\"margin-bottom: 6px; padding-bottom: 6px; flex-shrink: 0;\">\n        <div class=\"w-title\"><i class=\"fa fa-video-camera\" style=\"color: #00bcd4;\"></i> Watch-Dog 3</div>\n        <div class=\"w-header-right\">\n            <span class=\"w-badge on\"><span class=\"w-dot\"></span> LIVE</span>\n            <a href=\"http://<RPI4_TAILSCALE_IP>:1984/stream.html?src=Watch-Dog-3\" target=\"_blank\" title=\"Open fullscreen stream\"\n               style=\"color: #8b949e; text-decoration: none; padding: 2px 6px; border: 1px solid #2a3247; border-radius: 5px; font-size: 0.8em;\">\n                <i class=\"fa fa-external-link\"></i>\n            </a>\n        </div>\n    </div>\n    <div style=\"flex: 1; min-height: 0; width: 100%; border-radius: 8px; overflow: hidden; border: 1px solid #262e42; background: #000;\">\n        <iframe src=\"http://<RPI4_TAILSCALE_IP>:1984/stream.html?src=Watch-Dog-3&mode=mjpeg\"\n                style=\"width: 100%; height: 100%; border: none; display: block;\"\n                allow=\"autoplay; fullscreen\"\n                scrolling=\"no\">\n        </iframe>\n    </div>\n    <div class=\"ptz-slim-bar\">\n        <button class=\"ptz-slim-btn\" title=\"Left\" ng-click=\"send({topic: 'home_lab/cam/wd3/ptz', payload: 4})\"><i class=\"fa fa-chevron-left\"></i></button>\n        <button class=\"ptz-slim-btn\" title=\"Up\" ng-click=\"send({topic: 'home_lab/cam/wd3/ptz', payload: 0})\"><i class=\"fa fa-chevron-up\"></i></button>\n        <button class=\"ptz-slim-btn stop\" title=\"Stop\" ng-click=\"send({topic: 'home_lab/cam/wd3/ptz', payload: 1})\"><i class=\"fa fa-stop\"></i></button>\n        <button class=\"ptz-slim-btn\" title=\"Down\" ng-click=\"send({topic: 'home_lab/cam/wd3/ptz', payload: 2})\"><i class=\"fa fa-chevron-down\"></i></button>\n        <button class=\"ptz-slim-btn\" title=\"Right\" ng-click=\"send({topic: 'home_lab/cam/wd3/ptz', payload: 6})\"><i class=\"fa fa-chevron-right\"></i></button>\n    </div>\n</div>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 190,
+        "y": 260,
+        "wires": [
+            [
+                "func_oracle_ptz_pub"
+            ]
+        ]
+    },
+    {
+        "id": "cfeeca84e6fb96f9",
+        "type": "ui_template",
+        "z": "3a12b8b8ca90a507",
+        "group": "9124a6bbd4256310",
+        "name": "Watch-Dog 1",
+        "order": 1,
+        "width": 8,
+        "height": 8,
+        "format": "<style>\n.ptz-slim-bar {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 6px;\n    margin-top: 6px;\n    height: 28px;\n    flex-shrink: 0;\n}\n.ptz-slim-btn {\n    background: #1a2130;\n    color: #00bcd4;\n    border: 1px solid #2b354b;\n    border-radius: 6px;\n    width: 44px;\n    height: 28px;\n    font-size: 12px;\n    cursor: pointer;\n    transition: 0.15s;\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    padding: 0;\n}\n.ptz-slim-btn:hover {\n    background: #243045;\n    border-color: #00bcd4;\n    color: #e0f7fa;\n}\n.ptz-slim-btn:active {\n    background: #00bcd4;\n    color: #0d1017;\n}\n.ptz-slim-btn.stop {\n    color: #ff5252;\n    border-color: #462630;\n    width: 34px;\n}\n.ptz-slim-btn.stop:hover {\n    background: #3b1c24;\n    border-color: #ff5252;\n    color: #ff8a80;\n}\n</style>\n<div class=\"w-card\" style=\"padding: 10px 12px;\">\n    <div class=\"w-card-header\" style=\"margin-bottom: 6px; padding-bottom: 6px; flex-shrink: 0;\">\n        <div class=\"w-title\"><i class=\"fa fa-video-camera\" style=\"color: #00bcd4;\"></i> Watch-Dog 1</div>\n        <div class=\"w-header-right\">\n            <span class=\"w-badge on\"><span class=\"w-dot\"></span> LIVE</span>\n            <a href=\"http://<RPI4_TAILSCALE_IP>:1984/stream.html?src=Watch-Dog-1\" target=\"_blank\" title=\"Open fullscreen stream\"\n               style=\"color: #8b949e; text-decoration: none; padding: 2px 6px; border: 1px solid #2a3247; border-radius: 5px; font-size: 0.8em;\">\n                <i class=\"fa fa-external-link\"></i>\n            </a>\n        </div>\n    </div>\n    <div style=\"flex: 1; min-height: 0; width: 100%; border-radius: 8px; overflow: hidden; border: 1px solid #262e42; background: #000;\">\n        <iframe src=\"http://<RPI4_TAILSCALE_IP>:1984/stream.html?src=Watch-Dog-1&mode=webrtc\"\n                style=\"width: 100%; height: 100%; border: none; display: block;\"\n                allow=\"autoplay; fullscreen\"\n                scrolling=\"no\">\n        </iframe>\n    </div>\n    <div class=\"ptz-slim-bar\">\n        <button class=\"ptz-slim-btn\" title=\"Left\" ng-click=\"send({topic: 'home_lab/cam/wd1/ptz', payload: 'left'})\"><i class=\"fa fa-chevron-left\"></i></button>\n        <button class=\"ptz-slim-btn\" title=\"Up\" ng-click=\"send({topic: 'home_lab/cam/wd1/ptz', payload: 'up'})\"><i class=\"fa fa-chevron-up\"></i></button>\n        <button class=\"ptz-slim-btn stop\" title=\"Stop\" ng-click=\"send({topic: 'home_lab/cam/wd1/ptz', payload: 'stop'})\"><i class=\"fa fa-stop\"></i></button>\n        <button class=\"ptz-slim-btn\" title=\"Down\" ng-click=\"send({topic: 'home_lab/cam/wd1/ptz', payload: 'down'})\"><i class=\"fa fa-chevron-down\"></i></button>\n        <button class=\"ptz-slim-btn\" title=\"Right\" ng-click=\"send({topic: 'home_lab/cam/wd1/ptz', payload: 'right'})\"><i class=\"fa fa-chevron-right\"></i></button>\n    </div>\n</div>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 190,
+        "y": 100,
+        "wires": [
+            [
+                "func_oracle_ptz_pub"
+            ]
+        ]
+    },
+    {
+        "id": "3b5e7242c5273a37",
+        "type": "ui_template",
+        "z": "3a12b8b8ca90a507",
+        "group": "9de53b32e9ef336f",
+        "name": "Watch-Dog 2",
+        "order": 1,
+        "width": 8,
+        "height": 8,
+        "format": "<style>\n.ptz-slim-bar {\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 6px;\n    margin-top: 6px;\n    height: 28px;\n    flex-shrink: 0;\n}\n.ptz-slim-btn {\n    background: #1a2130;\n    color: #00bcd4;\n    border: 1px solid #2b354b;\n    border-radius: 6px;\n    width: 44px;\n    height: 28px;\n    font-size: 12px;\n    cursor: pointer;\n    transition: 0.15s;\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    padding: 0;\n}\n.ptz-slim-btn:hover {\n    background: #243045;\n    border-color: #00bcd4;\n    color: #e0f7fa;\n}\n.ptz-slim-btn:active {\n    background: #00bcd4;\n    color: #0d1017;\n}\n.ptz-slim-btn.stop {\n    color: #ff5252;\n    border-color: #462630;\n    width: 34px;\n}\n.ptz-slim-btn.stop:hover {\n    background: #3b1c24;\n    border-color: #ff5252;\n    color: #ff8a80;\n}\n</style>\n<div class=\"w-card\" style=\"padding: 10px 12px;\">\n    <div class=\"w-card-header\" style=\"margin-bottom: 6px; padding-bottom: 6px; flex-shrink: 0;\">\n        <div class=\"w-title\"><i class=\"fa fa-video-camera\" style=\"color: #00bcd4;\"></i> Watch-Dog 2</div>\n        <div class=\"w-header-right\">\n            <span class=\"w-badge on\"><span class=\"w-dot\"></span> LIVE</span>\n            <a href=\"http://<RPI4_TAILSCALE_IP>:1984/stream.html?src=Watch-Dog-2\" target=\"_blank\" title=\"Open fullscreen stream\"\n               style=\"color: #8b949e; text-decoration: none; padding: 2px 6px; border: 1px solid #2a3247; border-radius: 5px; font-size: 0.8em;\">\n                <i class=\"fa fa-external-link\"></i>\n            </a>\n        </div>\n    </div>\n    <div style=\"flex: 1; min-height: 0; width: 100%; border-radius: 8px; overflow: hidden; border: 1px solid #262e42; background: #000;\">\n        <iframe src=\"http://<RPI4_TAILSCALE_IP>:1984/stream.html?src=Watch-Dog-2&mode=webrtc\"\n                style=\"width: 100%; height: 100%; border: none; display: block;\"\n                allow=\"autoplay; fullscreen\"\n                scrolling=\"no\">\n        </iframe>\n    </div>\n    <div class=\"ptz-slim-bar\">\n        <button class=\"ptz-slim-btn\" title=\"Left\" ng-click=\"send({topic: 'home_lab/cam/wd2/ptz', payload: 'left'})\"><i class=\"fa fa-chevron-left\"></i></button>\n        <button class=\"ptz-slim-btn\" title=\"Up\" ng-click=\"send({topic: 'home_lab/cam/wd2/ptz', payload: 'up'})\"><i class=\"fa fa-chevron-up\"></i></button>\n        <button class=\"ptz-slim-btn stop\" title=\"Stop\" ng-click=\"send({topic: 'home_lab/cam/wd2/ptz', payload: 'stop'})\"><i class=\"fa fa-stop\"></i></button>\n        <button class=\"ptz-slim-btn\" title=\"Down\" ng-click=\"send({topic: 'home_lab/cam/wd2/ptz', payload: 'down'})\"><i class=\"fa fa-chevron-down\"></i></button>\n        <button class=\"ptz-slim-btn\" title=\"Right\" ng-click=\"send({topic: 'home_lab/cam/wd2/ptz', payload: 'right'})\"><i class=\"fa fa-chevron-right\"></i></button>\n    </div>\n</div>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 190,
+        "y": 180,
+        "wires": [
+            [
+                "func_oracle_ptz_pub"
+            ]
+        ]
+    },
+    {
+        "id": "func_oracle_ptz_pub",
+        "type": "function",
+        "z": "3a12b8b8ca90a507",
+        "name": "PTZ MQTT Guard",
+        "func": "const t = String(msg.topic || \"\").trim();\nconst p = String(msg.payload ?? \"\").trim();\nconst valid = {\n    \"home_lab/cam/wd1/ptz\": [\"up\", \"down\", \"left\", \"right\", \"stop\"],\n    \"home_lab/cam/wd2/ptz\": [\"up\", \"down\", \"left\", \"right\", \"stop\"],\n    \"home_lab/cam/wd3/ptz\": [\"0\", \"1\", \"2\", \"4\", \"6\"]\n};\nif (!valid[t] || !valid[t].includes(p)) return null;\nreturn { topic: t, payload: p, retain: false, qos: 0 };",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 160,
+        "wires": [
+            [
+                "mqtt_out_cam_ptz"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out_cam_ptz",
+        "type": "mqtt out",
+        "z": "3a12b8b8ca90a507",
+        "name": "MQTT Out Camera PTZ",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_local",
+        "x": 690,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "mqtt_in_xiao_status",
+        "type": "mqtt in",
+        "z": "tab_xiao_esp32s3",
+        "name": "XIAO Status JSON",
+        "topic": "home_lab/cam/xiao_s3/status",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "mqtt_broker_local",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 160,
+        "wires": [
+            [
+                "ui_tpl_xiao_cam"
+            ]
+        ]
+    },
+    {
+        "id": "ui_tpl_xiao_cam",
+        "type": "ui_template",
+        "z": "tab_xiao_esp32s3",
+        "group": "ui_group_xiao_cam",
+        "name": "XIAO ESP32S3 Camera Card",
+        "order": 1,
+        "width": 12,
+        "height": 11,
+        "format": "<div class=\"w-card\" style=\"padding: 12px 14px;\">\n    <div class=\"w-card-header\" style=\"margin-bottom: 8px; padding-bottom: 8px; flex-shrink: 0;\">\n        <div class=\"w-title\">\n            <i class=\"fa fa-camera\" style=\"color: #00bcd4;\"></i>\n            <span>XIAO ESP32S3 Sense · OV2640</span>\n        </div>\n        <div class=\"w-header-right\">\n            <span class=\"w-ip\" id=\"xiaoIpBadge\"><XIAO_CAM_IP></span>\n            <span class=\"w-badge info\" id=\"xiaoFpsBadge\">-- FPS</span>\n            <span class=\"w-badge info\" id=\"xiaoResBadge\">VGA</span>\n            <span class=\"w-badge info\" id=\"xiaoPsramBadge\">8MB PSRAM</span>\n            <span class=\"w-badge off\" id=\"xiaoLiveBadge\"><span class=\"w-dot\"></span> CONNECTING</span>\n            <a id=\"xiaoExtLink\" href=\"http://<XIAO_CAM_IP>:81/stream\" target=\"_blank\" title=\"Abrir stream direto\"\n               style=\"color: #8b949e; text-decoration: none; padding: 2px 6px; border: 1px solid #2a3247; border-radius: 5px; font-size: 0.8em;\">\n                <i class=\"fa fa-external-link\"></i>\n            </a>\n        </div>\n    </div>\n    <div style=\"flex: 1; min-height: 0; width: 100%; border-radius: 8px; overflow: hidden; border: 1px solid #262e42; background: #080b10; display: flex; align-items: center; justify-content: center; position: relative;\">\n        <img id=\"xiaoCamStream\" src=\"http://<XIAO_CAM_IP>:81/stream\" style=\"width: 100%; height: 100%; object-fit: contain; display: block;\"\n             onload=\"document.getElementById('xiaoCamPlaceholder').style.display='none'; var b=document.getElementById('xiaoLiveBadge'); b.className='w-badge on'; b.innerHTML='<span class=w-dot></span> LIVE';\"\n             onerror=\"document.getElementById('xiaoCamPlaceholder').style.display='block';\" />\n        <div id=\"xiaoCamPlaceholder\" style=\"position: absolute; color: #586375; font-family: 'Roboto Mono', monospace; font-size: 0.85em; text-align: center; pointer-events: none;\">\n            <i class=\"fa fa-video-camera\" style=\"font-size: 2em; display: block; margin-bottom: 8px; opacity: 0.5;\"></i>\n            Conectando ao stream MJPEG em <span style=\"color: #00bcd4;\">http://<XIAO_CAM_IP>:81/stream</span>\n        </div>\n    </div>\n    <div class=\"ptz-slim-bar\" style=\"margin-top: 8px; gap: 6px; flex-wrap: wrap;\">\n        <button class=\"ptz-slim-btn\" style=\"width: auto; padding: 0 10px;\" ng-click=\"send({topic: 'home_lab/cam/xiao_s3/cmd', payload: 'led_toggle'})\">\n            <i class=\"fa fa-lightbulb-o\" style=\"margin-right: 5px;\"></i> LED\n        </button>\n        <button class=\"ptz-slim-btn\" style=\"width: auto; padding: 0 10px;\" ng-click=\"send({topic: 'home_lab/cam/xiao_s3/cmd', payload: 'qvga'})\">\n            QVGA (320×240)\n        </button>\n        <button class=\"ptz-slim-btn\" style=\"width: auto; padding: 0 10px;\" ng-click=\"send({topic: 'home_lab/cam/xiao_s3/cmd', payload: 'vga'})\">\n            VGA (640×480)\n        </button>\n        <button class=\"ptz-slim-btn\" style=\"width: auto; padding: 0 10px;\" ng-click=\"send({topic: 'home_lab/cam/xiao_s3/cmd', payload: 'svga'})\">\n            SVGA (800×600)\n        </button>\n        <button class=\"ptz-slim-btn\" style=\"width: auto; padding: 0 10px;\" ng-click=\"send({topic: 'home_lab/cam/xiao_s3/cmd', payload: 'xga'})\">\n            XGA (1024×768)\n        </button>\n        <button class=\"ptz-slim-btn\" style=\"width: auto; padding: 0 10px;\" ng-click=\"send({topic: 'home_lab/cam/xiao_s3/cmd', payload: 'flip'})\">\n            <i class=\"fa fa-arrows-v\" style=\"margin-right: 5px;\"></i> Flip\n        </button>\n        <button class=\"ptz-slim-btn\" style=\"width: auto; padding: 0 10px;\" id=\"xiaoWbBtn\" ng-click=\"send({topic: 'home_lab/cam/xiao_s3/cmd', payload: 'wb_cycle'})\">\n            <i class=\"fa fa-adjust\" style=\"margin-right: 5px;\"></i> WB: Auto\n        </button>\n    </div>\n</div>\n<script>\n(function(scope) {\n    var curStreamUrl = 'http://<XIAO_CAM_IP>:81/stream';\n    scope.$watch('msg', function(msg) {\n        if (!msg || !msg.payload) return;\n        if (msg.topic === 'home_lab/cam/xiao_s3/status') {\n            var d = msg.payload;\n            var ipEl = document.getElementById('xiaoIpBadge');\n            var fpsEl = document.getElementById('xiaoFpsBadge');\n            var resEl = document.getElementById('xiaoResBadge');\n            var psEl = document.getElementById('xiaoPsramBadge');\n            var wbBtn = document.getElementById('xiaoWbBtn');\n            var linkEl = document.getElementById('xiaoExtLink');\n            var img = document.getElementById('xiaoCamStream');\n            if (ipEl && d.ip) ipEl.innerText = d.ip + ' (' + (d.rssi || 0) + ' dBm)';\n            if (fpsEl && d.fps !== undefined) fpsEl.innerText = Number(d.fps).toFixed(1) + ' FPS';\n            if (resEl && d.res) resEl.innerText = d.res;\n            if (psEl && d.psram_kb) psEl.innerText = d.psram_kb + ' KB PSRAM';\n            if (wbBtn && d.wb) wbBtn.innerHTML = '<i class=\"fa fa-adjust\" style=\"margin-right: 5px;\"></i> WB: ' + d.wb;\n            if (d.stream_url && d.stream_url !== curStreamUrl) {\n                curStreamUrl = d.stream_url;\n                if (img) img.src = curStreamUrl;\n                if (linkEl) linkEl.href = curStreamUrl;\n            }\n        }\n    });\n})(scope);\n</script>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 450,
+        "y": 160,
+        "wires": [
+            [
+                "mqtt_out_xiao_cmd"
+            ]
+        ]
+    },
+    {
+        "id": "mqtt_out_xiao_cmd",
+        "type": "mqtt out",
+        "z": "tab_xiao_esp32s3",
+        "name": "XIAO Command Out",
+        "topic": "home_lab/cam/xiao_s3/cmd",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "mqtt_broker_local",
+        "x": 730,
+        "y": 160,
+        "wires": []
+    }
+]
